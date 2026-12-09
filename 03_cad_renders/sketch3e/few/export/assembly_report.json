@@ -1,0 +1,46 @@
+{
+ "role": "few",
+ "parts": 13,
+ "clashes": [],
+ "running_clashes": [],
+ "mass_kg": {
+  "cores": 2.772,
+  "coils": 3.216,
+  "joints": 0.418,
+  "flaps": 1.961,
+  "shaft": 0.507,
+  "spoke_hub": 0.29,
+  "drum": 0.513,
+  "end_cap_A": 0.368,
+  "bearing_A": 0.066,
+  "end_cap_B": 0.368,
+  "bearing_B": 0.066
+ },
+ "mass_total_kg": 10.55,
+ "mass_analytic_kg": 12.55,
+ "mass_analytic_parts": {
+  "stator_cores": 2.772,
+  "rotor_flaps": 1.961,
+  "coils": 3.516,
+  "joints": 0.241,
+  "structure": 4.059,
+  "total": 12.549
+ },
+ "OD_mm": 210.0,
+ "stack_mm": 97.4,
+ "length_overall_mm": 131.4,
+ "phases": [
+  "A",
+  "C",
+  "B",
+  "A",
+  "C",
+  "B",
+  "A",
+  "C",
+  "B",
+  "A",
+  "C",
+  "B"
+ ]
+}

@@ -1,0 +1,13 @@
+part,qty,material_grade,side,mass_kg
+stator_core,1,"M-19 non-oriented electrical steel, 0.35 mm, C5 coating",stator,5.4738
+coils_A,12,"enamelled copper wire, grade 2, class 220 (C) for >180 C duty",stator,0.3498
+coils_B,12,"enamelled copper wire, grade 2, class 220 (C) for >180 C duty",stator,0.3498
+coils_C,12,"enamelled copper wire, grade 2, class 220 (C) for >180 C duty",stator,0.3498
+end_windings,2,"enamelled copper wire, grade 2, class 220 (C) for >180 C duty",stator,1.9916
+rotor_core,3,"M-19 non-oriented electrical steel, 0.35 mm, C5 coating",rotor,3.46
+shaft,1,"17-4PH stainless, condition H1150",rotor,1.0683
+housing,1,6061-T6 aluminium,stator,0.9216
+end_shield_A,1,6061-T6 aluminium,stator,0.5366
+bearing_A,2,"6006-2Z deep-groove ball bearing, long-life polyurea grease",rotor,0.0812
+end_shield_B,1,6061-T6 aluminium,stator,0.5366
+bearing_B,2,"6006-2Z deep-groove ball bearing, long-life polyurea grease",rotor,0.0812

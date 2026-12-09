@@ -1,0 +1,24 @@
+{
+ "parts": 24,
+ "clashes": [],
+ "running_clashes": [],
+ "mass_kg": {
+  "stator": 6.619,
+  "rotor": 15.2
+ },
+ "mass_by_material": {
+  "back_iron": 13.669,
+  "core": 3.92,
+  "carrier_s": 1.345,
+  "alu": 0.94,
+  "stainless": 0.853,
+  "pm_n": 0.228,
+  "pm_s": 0.228,
+  "phase_A": 0.167,
+  "phase_B": 0.167,
+  "phase_C": 0.167,
+  "race": 0.133,
+  "ball": 0.003
+ },
+ "mass_total_kg": 21.82
+}

@@ -1,0 +1,345 @@
+{
+ "script": "windings",
+ "layers": [
+  "mount",
+  "cap_A",
+  "end_A",
+  "stator_1",
+  "rotor_2",
+  "stator_3",
+  "rotor_4",
+  "stator_5",
+  "end_B",
+  "cap_B",
+  "shell"
+ ],
+ "explode_center": "stator_3",
+ "shell_explode": true,
+ "section_angle_deg": 7.5,
+ "parts": [
+  {
+   "name": "stator_1_coils_A",
+   "stl": "stl/stator_1_coils_A.stl",
+   "color": [
+    0.93,
+    0.68,
+    0.1
+   ],
+   "metallic": true,
+   "side": "stator",
+   "layer": "stator_1",
+   "volume_mm3": 31838.3,
+   "z_range": [
+    8.464,
+    26.536
+   ],
+   "r_max": 80.518
+  },
+  {
+   "name": "stator_1_coils_B",
+   "stl": "stl/stator_1_coils_B.stl",
+   "color": [
+    0.15,
+    0.62,
+    0.35
+   ],
+   "metallic": true,
+   "side": "stator",
+   "layer": "stator_1",
+   "volume_mm3": 31838.3,
+   "z_range": [
+    8.464,
+    26.536
+   ],
+   "r_max": 90.66
+  },
+  {
+   "name": "stator_1_coils_C",
+   "stl": "stl/stator_1_coils_C.stl",
+   "color": [
+    0.5,
+    0.32,
+    0.8
+   ],
+   "metallic": true,
+   "side": "stator",
+   "layer": "stator_1",
+   "volume_mm3": 31838.3,
+   "z_range": [
+    8.464,
+    26.536
+   ],
+   "r_max": 94.925
+  },
+  {
+   "name": "stator_1_coils_U",
+   "stl": "stl/stator_1_coils_U.stl",
+   "color": [
+    0.98,
+    0.84,
+    0.45
+   ],
+   "metallic": true,
+   "side": "stator",
+   "layer": "stator_1",
+   "volume_mm3": 31838.3,
+   "z_range": [
+    8.464,
+    26.536
+   ],
+   "r_max": 90.66
+  },
+  {
+   "name": "stator_1_coils_V",
+   "stl": "stl/stator_1_coils_V.stl",
+   "color": [
+    0.5,
+    0.82,
+    0.6
+   ],
+   "metallic": true,
+   "side": "stator",
+   "layer": "stator_1",
+   "volume_mm3": 31838.3,
+   "z_range": [
+    8.464,
+    26.536
+   ],
+   "r_max": 80.518
+  },
+  {
+   "name": "stator_1_coils_W",
+   "stl": "stl/stator_1_coils_W.stl",
+   "color": [
+    0.74,
+    0.62,
+    0.92
+   ],
+   "metallic": true,
+   "side": "stator",
+   "layer": "stator_1",
+   "volume_mm3": 31838.3,
+   "z_range": [
+    8.464,
+    26.536
+   ],
+   "r_max": 94.925
+  },
+  {
+   "name": "stator_3_coils_A",
+   "stl": "stl/stator_3_coils_A.stl",
+   "color": [
+    0.93,
+    0.68,
+    0.1
+   ],
+   "metallic": true,
+   "side": "stator",
+   "layer": "stator_3",
+   "volume_mm3": 31838.3,
+   "z_range": [
+    37.464,
+    55.536
+   ],
+   "r_max": 80.518
+  },
+  {
+   "name": "stator_3_coils_B",
+   "stl": "stl/stator_3_coils_B.stl",
+   "color": [
+    0.15,
+    0.62,
+    0.35
+   ],
+   "metallic": true,
+   "side": "stator",
+   "layer": "stator_3",
+   "volume_mm3": 31838.3,
+   "z_range": [
+    37.464,
+    55.536
+   ],
+   "r_max": 90.66
+  },
+  {
+   "name": "stator_3_coils_C",
+   "stl": "stl/stator_3_coils_C.stl",
+   "color": [
+    0.5,
+    0.32,
+    0.8
+   ],
+   "metallic": true,
+   "side": "stator",
+   "layer": "stator_3",
+   "volume_mm3": 31838.3,
+   "z_range": [
+    37.464,
+    55.536
+   ],
+   "r_max": 94.925
+  },
+  {
+   "name": "stator_3_coils_U",
+   "stl": "stl/stator_3_coils_U.stl",
+   "color": [
+    0.98,
+    0.84,
+    0.45
+   ],
+   "metallic": true,
+   "side": "stator",
+   "layer": "stator_3",
+   "volume_mm3": 31838.3,
+   "z_range": [
+    37.464,
+    55.536
+   ],
+   "r_max": 90.66
+  },
+  {
+   "name": "stator_3_coils_V",
+   "stl": "stl/stator_3_coils_V.stl",
+   "color": [
+    0.5,
+    0.82,
+    0.6
+   ],
+   "metallic": true,
+   "side": "stator",
+   "layer": "stator_3",
+   "volume_mm3": 31838.3,
+   "z_range": [
+    37.464,
+    55.536
+   ],
+   "r_max": 80.518
+  },
+  {
+   "name": "stator_3_coils_W",
+   "stl": "stl/stator_3_coils_W.stl",
+   "color": [
+    0.74,
+    0.62,
+    0.92
+   ],
+   "metallic": true,
+   "side": "stator",
+   "layer": "stator_3",
+   "volume_mm3": 31838.3,
+   "z_range": [
+    37.464,
+    55.536
+   ],
+   "r_max": 94.925
+  },
+  {
+   "name": "stator_5_coils_A",
+   "stl": "stl/stator_5_coils_A.stl",
+   "color": [
+    0.93,
+    0.68,
+    0.1
+   ],
+   "metallic": true,
+   "side": "stator",
+   "layer": "stator_5",
+   "volume_mm3": 31838.3,
+   "z_range": [
+    66.464,
+    84.536
+   ],
+   "r_max": 80.518
+  },
+  {
+   "name": "stator_5_coils_B",
+   "stl": "stl/stator_5_coils_B.stl",
+   "color": [
+    0.15,
+    0.62,
+    0.35
+   ],
+   "metallic": true,
+   "side": "stator",
+   "layer": "stator_5",
+   "volume_mm3": 31838.3,
+   "z_range": [
+    66.464,
+    84.536
+   ],
+   "r_max": 90.66
+  },
+  {
+   "name": "stator_5_coils_C",
+   "stl": "stl/stator_5_coils_C.stl",
+   "color": [
+    0.5,
+    0.32,
+    0.8
+   ],
+   "metallic": true,
+   "side": "stator",
+   "layer": "stator_5",
+   "volume_mm3": 31838.3,
+   "z_range": [
+    66.464,
+    84.536
+   ],
+   "r_max": 94.925
+  },
+  {
+   "name": "stator_5_coils_U",
+   "stl": "stl/stator_5_coils_U.stl",
+   "color": [
+    0.98,
+    0.84,
+    0.45
+   ],
+   "metallic": true,
+   "side": "stator",
+   "layer": "stator_5",
+   "volume_mm3": 31838.3,
+   "z_range": [
+    66.464,
+    84.536
+   ],
+   "r_max": 90.66
+  },
+  {
+   "name": "stator_5_coils_V",
+   "stl": "stl/stator_5_coils_V.stl",
+   "color": [
+    0.5,
+    0.82,
+    0.6
+   ],
+   "metallic": true,
+   "side": "stator",
+   "layer": "stator_5",
+   "volume_mm3": 31838.3,
+   "z_range": [
+    66.464,
+    84.536
+   ],
+   "r_max": 80.518
+  },
+  {
+   "name": "stator_5_coils_W",
+   "stl": "stl/stator_5_coils_W.stl",
+   "color": [
+    0.74,
+    0.62,
+    0.92
+   ],
+   "metallic": true,
+   "side": "stator",
+   "layer": "stator_5",
+   "volume_mm3": 31838.3,
+   "z_range": [
+    66.464,
+    84.536
+   ],
+   "r_max": 94.925
+  }
+ ]
+}

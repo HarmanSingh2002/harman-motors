@@ -1,0 +1,23 @@
+{
+ "kind": "srm",
+ "parts": 11,
+ "clashes": [],
+ "running_clashes": [],
+ "mass_kg": {
+  "stator_core": 7.1872,
+  "coils_A": 1.1597,
+  "coils_B": 1.1597,
+  "coils_C": 1.1597,
+  "rotor_core": 3.297,
+  "shaft": 1.2782,
+  "housing": 0.9216,
+  "end_shield_A": 0.5366,
+  "bearing_A": 0.0797,
+  "end_shield_B": 0.5366,
+  "bearing_B": 0.0797
+ },
+ "mass_total_kg": 17.4,
+ "OD_mm": 210.0,
+ "length_overall_mm": 118.0,
+ "L_active_mm": 68.0
+}

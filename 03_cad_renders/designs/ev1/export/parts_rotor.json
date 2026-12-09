@@ -1,0 +1,271 @@
+{
+ "script": "rotor",
+ "layers": [
+  "mount",
+  "cap_A",
+  "end_A",
+  "stator_1",
+  "rotor_2",
+  "stator_3",
+  "end_B",
+  "cap_B",
+  "shell"
+ ],
+ "explode_center": "rotor_2",
+ "shell_explode": true,
+ "section_angle_deg": 6.0,
+ "parts": [
+  {
+   "name": "back_iron_A",
+   "stl": "stl/back_iron_A.stl",
+   "color": [
+    0.3,
+    0.32,
+    0.36
+   ],
+   "metallic": true,
+   "side": "rotor",
+   "layer": "end_A",
+   "volume_mm3": 272690.2,
+   "z_range": [
+    -0.092,
+    7.092
+   ],
+   "r_max": 131.092
+  },
+  {
+   "name": "pm_A_north",
+   "stl": "stl/pm_A_north.stl",
+   "color": [
+    0.8,
+    0.15,
+    0.15
+   ],
+   "metallic": false,
+   "side": "rotor",
+   "layer": "end_A",
+   "volume_mm3": 15967.9,
+   "z_range": [
+    6.997,
+    8.153
+   ],
+   "r_max": 129.976
+  },
+  {
+   "name": "pm_A_south",
+   "stl": "stl/pm_A_south.stl",
+   "color": [
+    0.13,
+    0.3,
+    0.68
+   ],
+   "metallic": false,
+   "side": "rotor",
+   "layer": "end_A",
+   "volume_mm3": 15967.9,
+   "z_range": [
+    6.997,
+    8.153
+   ],
+   "r_max": 129.976
+  },
+  {
+   "name": "back_iron_B",
+   "stl": "stl/back_iron_B.stl",
+   "color": [
+    0.3,
+    0.32,
+    0.36
+   ],
+   "metallic": true,
+   "side": "rotor",
+   "layer": "end_B",
+   "volume_mm3": 272690.2,
+   "z_range": [
+    73.208,
+    80.392
+   ],
+   "r_max": 131.092
+  },
+  {
+   "name": "pm_B_north",
+   "stl": "stl/pm_B_north.stl",
+   "color": [
+    0.8,
+    0.15,
+    0.15
+   ],
+   "metallic": false,
+   "side": "rotor",
+   "layer": "end_B",
+   "volume_mm3": 15967.9,
+   "z_range": [
+    72.147,
+    73.303
+   ],
+   "r_max": 129.976
+  },
+  {
+   "name": "pm_B_south",
+   "stl": "stl/pm_B_south.stl",
+   "color": [
+    0.13,
+    0.3,
+    0.68
+   ],
+   "metallic": false,
+   "side": "rotor",
+   "layer": "end_B",
+   "volume_mm3": 15967.9,
+   "z_range": [
+    72.147,
+    73.303
+   ],
+   "r_max": 129.976
+  },
+  {
+   "name": "rotor_2_cores",
+   "stl": "stl/rotor_2_cores.stl",
+   "color": [
+    0.42,
+    0.45,
+    0.5
+   ],
+   "metallic": true,
+   "side": "rotor",
+   "layer": "rotor_2",
+   "volume_mm3": 297190.1,
+   "z_range": [
+    33.11,
+    47.19
+   ],
+   "r_max": 129.981
+  },
+  {
+   "name": "rotor_2_carrier",
+   "stl": "stl/rotor_2_carrier.stl",
+   "color": [
+    0.55,
+    0.62,
+    0.52
+   ],
+   "metallic": false,
+   "side": "rotor",
+   "layer": "rotor_2",
+   "volume_mm3": 177446.2,
+   "z_range": [
+    33.061,
+    47.239
+   ],
+   "r_max": 135.088
+  },
+  {
+   "name": "rotor_2_flange",
+   "stl": "stl/rotor_2_flange.stl",
+   "color": [
+    0.62,
+    0.66,
+    0.72
+   ],
+   "metallic": true,
+   "side": "rotor",
+   "layer": "rotor_2",
+   "volume_mm3": 72834.7,
+   "z_range": [
+    33.051,
+    47.249
+   ],
+   "r_max": 141.099
+  },
+  {
+   "name": "stator_1_drum_rail",
+   "stl": "stl/stator_1_drum_rail.stl",
+   "color": [
+    0.72,
+    0.52,
+    0.25
+   ],
+   "metallic": false,
+   "side": "rotor",
+   "layer": "stator_1",
+   "volume_mm3": 54423.4,
+   "z_range": [
+    8.051,
+    33.249
+   ],
+   "r_max": 141.099
+  },
+  {
+   "name": "stator_1_thrust_pads",
+   "stl": "stl/stator_1_thrust_pads.stl",
+   "color": [
+    0.1,
+    0.62,
+    0.66
+   ],
+   "metallic": false,
+   "side": "rotor",
+   "layer": "stator_1",
+   "volume_mm3": 480.0,
+   "z_range": [
+    9.859,
+    31.441
+   ],
+   "r_max": 137.5
+  },
+  {
+   "name": "stator_3_drum_rail",
+   "stl": "stl/stator_3_drum_rail.stl",
+   "color": [
+    0.72,
+    0.52,
+    0.25
+   ],
+   "metallic": false,
+   "side": "rotor",
+   "layer": "stator_3",
+   "volume_mm3": 54423.4,
+   "z_range": [
+    47.051,
+    72.249
+   ],
+   "r_max": 141.099
+  },
+  {
+   "name": "stator_3_thrust_pads",
+   "stl": "stl/stator_3_thrust_pads.stl",
+   "color": [
+    0.1,
+    0.62,
+    0.66
+   ],
+   "metallic": false,
+   "side": "rotor",
+   "layer": "stator_3",
+   "volume_mm3": 480.0,
+   "z_range": [
+    48.859,
+    70.441
+   ],
+   "r_max": 137.5
+  },
+  {
+   "name": "ipt_rx_ferrite",
+   "stl": "stl/ipt_rx_ferrite.stl",
+   "color": [
+    0.16,
+    0.16,
+    0.18
+   ],
+   "metallic": false,
+   "side": "rotor",
+   "layer": "cap_A",
+   "volume_mm3": 27143.4,
+   "z_range": [
+    -7.655,
+    -5.545
+   ],
+   "r_max": 78.055
+  }
+ ]
+}

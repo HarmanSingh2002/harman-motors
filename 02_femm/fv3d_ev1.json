@@ -1,0 +1,261 @@
+{
+ "design": "ev1",
+ "q2d": {
+  "grid": [
+   80,
+   420,
+   53
+  ],
+  "no_load": {
+   "psi_abc": [
+    7.535334149325968e-12,
+    0.016378304546616207,
+    -0.01637830451474855
+   ],
+   "psi_m": 0.018912037059318272,
+   "delta0_deg": 90.00000001696267,
+   "torque_cogging": 3.61311948554599e-08,
+   "gap_forces_N": {
+    "gap1": 3756.2433821054556,
+    "gap2": 1579.9624515639084
+   },
+   "b": {
+    "stator_tooth_max": 1.3619783563890344,
+    "stator_tooth_p99": 1.0100600262449013,
+    "stator_tooth_face_p99": 1.1803410122329352,
+    "rotor_pole_max": 0.7640281949827036,
+    "rotor_pole_p99": 0.6922657145256178,
+    "rotor_pole_face_p99": 0.7218463586430014,
+    "back_iron_max": 1.258732040272634,
+    "back_iron_p99": 1.0563194204460218,
+    "pm_min_B_along_M": 0.23175815580745543
+   },
+   "iters": 10,
+   "s": 139.18263006210327
+  },
+  "rated": {
+   "theta_deg": [
+    0.0,
+    0.2857142857142857,
+    0.5714285714285714
+   ],
+   "torque_stress": [
+    73.8261420748876,
+    74.95315317194797,
+    74.82015689345637
+   ],
+   "torque_psi": [
+    72.97133248356133,
+    74.39857724488522,
+    74.4067987328442
+   ],
+   "mean_stress": 74.53315071343064,
+   "mean_psi": 73.92556948709692,
+   "b": {
+    "stator_tooth_max": 1.644976004801672,
+    "stator_tooth_p99": 1.1254222651985342,
+    "stator_tooth_face_p99": 1.319363032536045,
+    "rotor_pole_max": 1.115417109755704,
+    "rotor_pole_p99": 0.8583903312032004,
+    "rotor_pole_face_p99": 0.9381170912926966,
+    "back_iron_max": 1.407733723041289,
+    "back_iron_p99": 1.1588840119938082,
+    "pm_min_B_along_M": 0.22547100096587822
+   }
+  },
+  "peak": {
+   "theta_deg": [
+    0.0,
+    0.2857142857142857
+   ],
+   "torque_stress": [
+    157.94324475830064,
+    160.37512140720648
+   ],
+   "torque_psi": [
+    156.1554036818375,
+    158.9541942656058
+   ],
+   "mean_stress": 159.15918308275354,
+   "mean_psi": 157.55479897372163,
+   "b": {
+    "stator_tooth_max": 1.8861547333320998,
+    "stator_tooth_p99": 1.3456827503850701,
+    "stator_tooth_face_p99": 1.559600482813226,
+    "rotor_pole_max": 1.6581074525942279,
+    "rotor_pole_p99": 1.2165098832995325,
+    "rotor_pole_face_p99": 1.3769489327813593,
+    "back_iron_max": 1.5831379572376616,
+    "back_iron_p99": 1.3110767099145393,
+    "pm_min_B_along_M": 0.20348422799814703
+   }
+  }
+ },
+ "3d": {
+  "grid": [
+   116,
+   420,
+   53
+  ],
+  "no_load": {
+   "psi_abc": [
+    3.862637303943552e-12,
+    0.01621606056427258,
+    -0.016216060571344715
+   ],
+   "psi_m": 0.018724693868039193,
+   "delta0_deg": 89.99999998490709,
+   "torque_cogging": 3.360947194424452e-08,
+   "gap_forces_N": {
+    "gap1": 3779.834236356427,
+    "gap2": 1451.3816278586517
+   },
+   "b": {
+    "stator_tooth_max": 1.7361663771058427,
+    "stator_tooth_p99": 1.0134564110499937,
+    "stator_tooth_face_p99": 1.198607423883401,
+    "rotor_pole_max": 0.942643069985279,
+    "rotor_pole_p99": 0.7089362671958684,
+    "rotor_pole_face_p99": 0.7106734828182735,
+    "back_iron_max": 1.2661376694538147,
+    "back_iron_p99": 1.0631627523149008,
+    "pm_min_B_along_M": 0.24469054037917573
+   },
+   "iters": 11,
+   "s": 420.1680979728699
+  },
+  "rated": {
+   "theta_deg": [
+    0.0,
+    0.2857142857142857,
+    0.5714285714285714
+   ],
+   "torque_stress": [
+    73.15232098829402,
+    74.2424630456567,
+    74.11219117333273
+   ],
+   "torque_psi": [
+    72.24527229257897,
+    73.66300117246787,
+    73.67703104284452
+   ],
+   "mean_stress": 73.83565840242782,
+   "mean_psi": 73.19510150263045,
+   "b": {
+    "stator_tooth_max": 1.9604435540078178,
+    "stator_tooth_p99": 1.1379478729699948,
+    "stator_tooth_face_p99": 1.3407851546110212,
+    "rotor_pole_max": 1.1718380268183808,
+    "rotor_pole_p99": 0.8923361258702065,
+    "rotor_pole_face_p99": 0.9386194176324276,
+    "back_iron_max": 1.3619957297478786,
+    "back_iron_p99": 1.1605211069332622,
+    "pm_min_B_along_M": 0.23754542336989515
+   }
+  },
+  "peak": {
+   "theta_deg": [
+    0.0,
+    0.2857142857142857
+   ],
+   "torque_stress": [
+    156.9627970377172,
+    159.31123391748207
+   ],
+   "torque_psi": [
+    155.05398064374145,
+    157.84859270732179
+   ],
+   "mean_stress": 158.13701547759962,
+   "mean_psi": 156.4512866755316,
+   "b": {
+    "stator_tooth_max": 2.08037021276637,
+    "stator_tooth_p99": 1.379359105244812,
+    "stator_tooth_face_p99": 1.5710243913521214,
+    "rotor_pole_max": 1.7276074670987533,
+    "rotor_pole_p99": 1.2718914379018993,
+    "rotor_pole_face_p99": 1.399082690981214,
+    "back_iron_max": 1.4885073038131988,
+    "back_iron_p99": 1.295373168404613,
+    "pm_min_B_along_M": 0.21535834876157514
+   }
+  }
+ },
+ "summary": {
+  "T_femm_rated": 76.35594851336778,
+  "T_femm_peak": 164.37658024422612,
+  "T_q2d_rated": 74.53315071343064,
+  "q2d_vs_femm": -0.023872374522569295,
+  "k_end_rated": 0.9906418512524101,
+  "k_end_peak": 0.9935777026159875,
+  "k_end_psi_noload": 0.9900939708032789,
+  "k_end_rated_psi": 0.9901188724072802,
+  "k_end_peak_psi": 0.9929960096082248,
+  "q2d_psi_vs_femm": -0.031829596430792306,
+  "T_rated_3d_corrected": 75.64139818941636,
+  "T_peak_3d_corrected": 163.3209049629307,
+  "emf_3d_corrected_V": 22.990096142180754,
+  "b_peak_3d": {
+   "stator_tooth_max": 2.08037021276637,
+   "stator_tooth_p99": 1.379359105244812,
+   "stator_tooth_face_p99": 1.5710243913521214,
+   "rotor_pole_max": 1.7276074670987533,
+   "rotor_pole_p99": 1.2718914379018993,
+   "rotor_pole_face_p99": 1.399082690981214,
+   "back_iron_max": 1.4885073038131988,
+   "back_iron_p99": 1.295373168404613,
+   "pm_min_B_along_M": 0.21535834876157514
+  },
+  "gap_forces_noload_N": {
+   "gap1": 3779.834236356427,
+   "gap2": 1451.3816278586517
+  }
+ },
+ "stiffness": {
+  "stator_1": {
+   "net_force_N": -2176.263492805887,
+   "net_force_shifted_N": -1750.7014250173,
+   "k_N_per_mm": 4255.62067788587,
+   "gaps": [
+    "gap1",
+    "gap2"
+   ]
+  },
+  "rotor_2": {
+   "net_force_N": -0.025634701658418635,
+   "net_force_shifted_N": 240.88631959937265,
+   "k_N_per_mm": 2409.1195430103107,
+   "gaps": [
+    "gap2",
+    "gap3"
+   ]
+  },
+  "gap_forces_full_q2d_N": {
+   "gap1": 3756.259688306071,
+   "gap2": 1579.996195500184,
+   "gap3": 1579.9705607985256,
+   "gap4": 3756.4953147842634
+  }
+ },
+ "log": [
+  "ev1: 3D finite-volume check, I_rated 183.8 A pk, I_peak 367.5 A pk",
+  "  [q2d] grid (80, np.int64(420), 53) = 1.78 M cells, sector 180 deg (periodic), copies 4",
+  "  [q2d] no-load: psi_m 18.912 mWb, delta0 90.0 deg, forces gap1 3.76 kN, gap2 1.58 kN  (10 it, 139 s)",
+  "  [q2d] rated th  0.00: T_stress   73.83  T_psi   72.97 N*m | stator_tooth_p99 1.12 stator_tooth_face_p99 1.30 rotor_pole_p99 0.84 rotor_pole_face_p99 0.89 back_iron_p99 1.14 pm_min_B_along_M 0.22  (14 it, 276 s)",
+  "  [q2d] rated th  0.29: T_stress   74.95  T_psi   74.40 N*m | stator_tooth_p99 1.13 stator_tooth_face_p99 1.31 rotor_pole_p99 0.84 rotor_pole_face_p99 0.90 back_iron_p99 1.15 pm_min_B_along_M 0.22  (15 it, 292 s)",
+  "  [q2d] rated th  0.57: T_stress   74.82  T_psi   74.41 N*m | stator_tooth_p99 1.12 stator_tooth_face_p99 1.32 rotor_pole_p99 0.86 rotor_pole_face_p99 0.94 back_iron_p99 1.16 pm_min_B_along_M 0.23  (14 it, 278 s)",
+  "  [q2d] peak th  0.00: T_stress  157.94  T_psi  156.16 N*m | stator_tooth_p99 1.35 stator_tooth_face_p99 1.53 rotor_pole_p99 1.17 rotor_pole_face_p99 1.36 back_iron_p99 1.29 pm_min_B_along_M 0.20  (19 it, 422 s)",
+  "  [q2d] peak th  0.29: T_stress  160.38  T_psi  158.95 N*m | stator_tooth_p99 1.35 stator_tooth_face_p99 1.56 rotor_pole_p99 1.22 rotor_pole_face_p99 1.38 back_iron_p99 1.31 pm_min_B_along_M 0.20  (20 it, 436 s)",
+  "  [3d] grid (116, np.int64(420), 53) = 2.58 M cells, sector 180 deg (periodic), copies 4",
+  "  [3d] no-load: psi_m 18.725 mWb, delta0 90.0 deg, forces gap1 3.78 kN, gap2 1.45 kN  (11 it, 420 s)",
+  "  [3d] rated th  0.00: T_stress   73.15  T_psi   72.25 N*m | stator_tooth_p99 1.13 stator_tooth_face_p99 1.32 rotor_pole_p99 0.86 rotor_pole_face_p99 0.89 back_iron_p99 1.14 pm_min_B_along_M 0.23  (29 it, 1323 s)",
+  "  [3d] rated th  0.29: T_stress   74.24  T_psi   73.66 N*m | stator_tooth_p99 1.14 stator_tooth_face_p99 1.34 rotor_pole_p99 0.87 rotor_pole_face_p99 0.90 back_iron_p99 1.16 pm_min_B_along_M 0.23  (30 it, 1392 s)",
+  "  [3d] rated th  0.57: T_stress   74.11  T_psi   73.68 N*m | stator_tooth_p99 1.13 stator_tooth_face_p99 1.34 rotor_pole_p99 0.89 rotor_pole_face_p99 0.94 back_iron_p99 1.16 pm_min_B_along_M 0.24  (29 it, 1384 s)",
+  "  [3d] peak th  0.00: T_stress  156.96  T_psi  155.05 N*m | stator_tooth_p99 1.38 stator_tooth_face_p99 1.55 rotor_pole_p99 1.25 rotor_pole_face_p99 1.37 back_iron_p99 1.28 pm_min_B_along_M 0.21  (36 it, 1909 s)",
+  "  [3d] peak th  0.29: T_stress  159.31  T_psi  157.85 N*m | stator_tooth_p99 1.38 stator_tooth_face_p99 1.57 rotor_pole_p99 1.27 rotor_pole_face_p99 1.40 back_iron_p99 1.30 pm_min_B_along_M 0.22  (37 it, 1956 s)",
+  "ev1 SUMMARY: FEMM 76.36 N*m | q2d 74.53 (-2.4 % vs FEMM) | k_end rated 0.991, peak 0.994, no-load flux 0.990 -> 3D rated 75.64 N*m, peak 163.3 N*m, EMF 23.0 Vpk",
+  "  [stiffness] stator_1: net axial force  -2176.3 N (+ toward gap2), shifted 0.1 mm:  -1750.7 N -> magnetic stiffness   4255.6 N/mm",
+  "  [stiffness] rotor_2: net axial force     -0.0 N (+ toward gap3), shifted 0.1 mm:    240.9 N -> magnetic stiffness   2409.1 N/mm"
+ ]
+}

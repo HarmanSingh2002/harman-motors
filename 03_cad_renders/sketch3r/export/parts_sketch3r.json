@@ -1,0 +1,543 @@
+{
+ "script": "sketch3r",
+ "layers": [
+  "cap_A",
+  "rotor",
+  "stator",
+  "cap_B"
+ ],
+ "explode_center": "stator",
+ "section_angle_deg": 0.0,
+ "radial_sections": [
+  [
+   "radial_section",
+   66.0
+  ]
+ ],
+ "geometry": {
+  "NR": 24,
+  "M_PH": 3,
+  "KS": 0.3333333333333333,
+  "KR": 0.4166666666666667,
+  "PITCH_DEG": 15.0,
+  "Z_RINGS": [
+   0.0,
+   33.0,
+   66.0
+  ],
+  "R_SHAFT": 15.0,
+  "R_ST_I": 54.0,
+  "R_COIL_I": 70.0,
+  "R_COIL_O": 84.0,
+  "R_TIP": 84.0,
+  "Z_ST": 11.0,
+  "H_COIL": 14.0,
+  "Z_ARM": [
+   11.5,
+   15.5
+  ],
+  "R_CYL": [
+   84.5,
+   92.5
+  ],
+  "R_LIP": [
+   47.5,
+   53.5
+  ],
+  "Z_LIP_LO": 4.0,
+  "J_W": 6.0,
+  "AIRGAP": 0.5,
+  "R_DRUM": [
+   92.5,
+   95.5
+  ],
+  "OD": 191.0,
+  "STACK": 97.0,
+  "SEGMENTS": 4,
+  "SEG_GAP_DEG": 3.0,
+  "core_offsets": [
+   0.0,
+   5.0,
+   10.0
+  ],
+  "turns": 5
+ },
+ "parts": [
+  {
+   "name": "ucores_ring1",
+   "stl": "stl/ucores_ring1.stl",
+   "color": [
+    0.42,
+    0.45,
+    0.5
+   ],
+   "metallic": true,
+   "side": "stator",
+   "layer": "stator",
+   "z_range": [
+    -11.008884618122984,
+    11.008884618122984
+   ],
+   "mass_kg": 0.4878
+  },
+  {
+   "name": "joints_ring1",
+   "stl": "stl/joints_ring1.stl",
+   "color": [
+    0.7,
+    0.72,
+    0.75
+   ],
+   "metallic": true,
+   "side": "stator",
+   "layer": "stator",
+   "z_range": [
+    -3.0020566353041196,
+    3.0020566353041196
+   ],
+   "mass_kg": 0.0761
+  },
+  {
+   "name": "coil_A_seg1",
+   "stl": "stl/coil_A_seg1.stl",
+   "color": [
+    0.93,
+    0.68,
+    0.1
+   ],
+   "metallic": true,
+   "side": "stator",
+   "layer": "stator",
+   "z_range": [
+    -6.735682261596326,
+    6.735682261596326
+   ],
+   "mass_kg": 0.1035
+  },
+  {
+   "name": "coil_A_seg2",
+   "stl": "stl/coil_A_seg2.stl",
+   "color": [
+    0.93,
+    0.68,
+    0.1
+   ],
+   "metallic": true,
+   "side": "stator",
+   "layer": "stator",
+   "z_range": [
+    -6.735682261596313,
+    6.735682261596313
+   ],
+   "mass_kg": 0.1035
+  },
+  {
+   "name": "coil_A_seg3",
+   "stl": "stl/coil_A_seg3.stl",
+   "color": [
+    0.93,
+    0.68,
+    0.1
+   ],
+   "metallic": true,
+   "side": "stator",
+   "layer": "stator",
+   "z_range": [
+    -6.735682261596318,
+    6.735682261596318
+   ],
+   "mass_kg": 0.1035
+  },
+  {
+   "name": "coil_A_seg4",
+   "stl": "stl/coil_A_seg4.stl",
+   "color": [
+    0.93,
+    0.68,
+    0.1
+   ],
+   "metallic": true,
+   "side": "stator",
+   "layer": "stator",
+   "z_range": [
+    -6.735682261596313,
+    6.735682261596313
+   ],
+   "mass_kg": 0.1035
+  },
+  {
+   "name": "flaps_ring1",
+   "stl": "stl/flaps_ring1.stl",
+   "color": [
+    0.33,
+    0.35,
+    0.4
+   ],
+   "metallic": true,
+   "side": "rotor",
+   "layer": "rotor",
+   "z_range": [
+    -15.515286740202546,
+    15.515286740202546
+   ],
+   "mass_kg": 0.9219
+  },
+  {
+   "name": "ucores_ring2",
+   "stl": "stl/ucores_ring2.stl",
+   "color": [
+    0.42,
+    0.45,
+    0.5
+   ],
+   "metallic": true,
+   "side": "stator",
+   "layer": "stator",
+   "z_range": [
+    21.991115381877012,
+    44.00888461812299
+   ],
+   "mass_kg": 0.4878
+  },
+  {
+   "name": "joints_ring2",
+   "stl": "stl/joints_ring2.stl",
+   "color": [
+    0.7,
+    0.72,
+    0.75
+   ],
+   "metallic": true,
+   "side": "stator",
+   "layer": "stator",
+   "z_range": [
+    29.997943364695878,
+    36.00205663530412
+   ],
+   "mass_kg": 0.0761
+  },
+  {
+   "name": "coil_B_seg1",
+   "stl": "stl/coil_B_seg1.stl",
+   "color": [
+    0.15,
+    0.62,
+    0.35
+   ],
+   "metallic": true,
+   "side": "stator",
+   "layer": "stator",
+   "z_range": [
+    26.264317738403676,
+    39.73568226159633
+   ],
+   "mass_kg": 0.1035
+  },
+  {
+   "name": "coil_B_seg2",
+   "stl": "stl/coil_B_seg2.stl",
+   "color": [
+    0.15,
+    0.62,
+    0.35
+   ],
+   "metallic": true,
+   "side": "stator",
+   "layer": "stator",
+   "z_range": [
+    26.264317738403683,
+    39.735682261596324
+   ],
+   "mass_kg": 0.1035
+  },
+  {
+   "name": "coil_B_seg3",
+   "stl": "stl/coil_B_seg3.stl",
+   "color": [
+    0.15,
+    0.62,
+    0.35
+   ],
+   "metallic": true,
+   "side": "stator",
+   "layer": "stator",
+   "z_range": [
+    26.264317738403683,
+    39.73568226159632
+   ],
+   "mass_kg": 0.1035
+  },
+  {
+   "name": "coil_B_seg4",
+   "stl": "stl/coil_B_seg4.stl",
+   "color": [
+    0.15,
+    0.62,
+    0.35
+   ],
+   "metallic": true,
+   "side": "stator",
+   "layer": "stator",
+   "z_range": [
+    26.264317738403683,
+    39.735682261596324
+   ],
+   "mass_kg": 0.1035
+  },
+  {
+   "name": "flaps_ring2",
+   "stl": "stl/flaps_ring2.stl",
+   "color": [
+    0.33,
+    0.35,
+    0.4
+   ],
+   "metallic": true,
+   "side": "rotor",
+   "layer": "rotor",
+   "z_range": [
+    17.484713259797456,
+    48.51528674020255
+   ],
+   "mass_kg": 0.9219
+  },
+  {
+   "name": "ucores_ring3",
+   "stl": "stl/ucores_ring3.stl",
+   "color": [
+    0.42,
+    0.45,
+    0.5
+   ],
+   "metallic": true,
+   "side": "stator",
+   "layer": "stator",
+   "z_range": [
+    54.991115381877016,
+    77.00888461812298
+   ],
+   "mass_kg": 0.4878
+  },
+  {
+   "name": "joints_ring3",
+   "stl": "stl/joints_ring3.stl",
+   "color": [
+    0.7,
+    0.72,
+    0.75
+   ],
+   "metallic": true,
+   "side": "stator",
+   "layer": "stator",
+   "z_range": [
+    62.99794336469588,
+    69.00205663530411
+   ],
+   "mass_kg": 0.0761
+  },
+  {
+   "name": "coil_C_seg1",
+   "stl": "stl/coil_C_seg1.stl",
+   "color": [
+    0.5,
+    0.32,
+    0.8
+   ],
+   "metallic": true,
+   "side": "stator",
+   "layer": "stator",
+   "z_range": [
+    59.26431773840367,
+    72.73568226159632
+   ],
+   "mass_kg": 0.1035
+  },
+  {
+   "name": "coil_C_seg2",
+   "stl": "stl/coil_C_seg2.stl",
+   "color": [
+    0.5,
+    0.32,
+    0.8
+   ],
+   "metallic": true,
+   "side": "stator",
+   "layer": "stator",
+   "z_range": [
+    59.26431773840368,
+    72.73568226159631
+   ],
+   "mass_kg": 0.1035
+  },
+  {
+   "name": "coil_C_seg3",
+   "stl": "stl/coil_C_seg3.stl",
+   "color": [
+    0.5,
+    0.32,
+    0.8
+   ],
+   "metallic": true,
+   "side": "stator",
+   "layer": "stator",
+   "z_range": [
+    59.26431773840368,
+    72.73568226159632
+   ],
+   "mass_kg": 0.1035
+  },
+  {
+   "name": "coil_C_seg4",
+   "stl": "stl/coil_C_seg4.stl",
+   "color": [
+    0.5,
+    0.32,
+    0.8
+   ],
+   "metallic": true,
+   "side": "stator",
+   "layer": "stator",
+   "z_range": [
+    59.26431773840368,
+    72.73568226159631
+   ],
+   "mass_kg": 0.1035
+  },
+  {
+   "name": "flaps_ring3",
+   "stl": "stl/flaps_ring3.stl",
+   "color": [
+    0.33,
+    0.35,
+    0.4
+   ],
+   "metallic": true,
+   "side": "rotor",
+   "layer": "rotor",
+   "z_range": [
+    50.48471325979745,
+    81.51528674020254
+   ],
+   "mass_kg": 0.9219
+  },
+  {
+   "name": "shaft",
+   "stl": "stl/shaft.stl",
+   "color": [
+    0.7,
+    0.72,
+    0.75
+   ],
+   "metallic": true,
+   "side": "stator",
+   "layer": "stator",
+   "z_range": [
+    -48.50671361574745,
+    114.50671361574746
+   ],
+   "mass_kg": 0.5057
+  },
+  {
+   "name": "spoke_hub",
+   "stl": "stl/spoke_hub.stl",
+   "color": [
+    0.7,
+    0.72,
+    0.75
+   ],
+   "metallic": true,
+   "side": "stator",
+   "layer": "stator",
+   "z_range": [
+    -14.50850388661344,
+    80.50850388661344
+   ],
+   "mass_kg": 0.3207
+  },
+  {
+   "name": "drum",
+   "stl": "stl/drum.stl",
+   "color": [
+    0.62,
+    0.66,
+    0.72
+   ],
+   "metallic": true,
+   "side": "rotor",
+   "layer": "rotor",
+   "z_range": [
+    -15.54274281692545,
+    81.54274281692545
+   ],
+   "mass_kg": 0.464
+  },
+  {
+   "name": "end_cap_A",
+   "stl": "stl/end_cap_A.stl",
+   "color": [
+    0.62,
+    0.66,
+    0.72
+   ],
+   "metallic": true,
+   "side": "rotor",
+   "layer": "cap_A",
+   "z_range": [
+    -32.51365091535315,
+    -15.457257183074551
+   ],
+   "mass_kg": 0.303
+  },
+  {
+   "name": "bearing_A",
+   "stl": "stl/bearing_A.stl",
+   "color": [
+    0.55,
+    0.57,
+    0.6
+   ],
+   "metallic": true,
+   "side": "rotor",
+   "layer": "cap_A",
+   "z_range": [
+    -32.51230821220366,
+    -19.487691787796336
+   ],
+   "mass_kg": 0.0664
+  },
+  {
+   "name": "end_cap_B",
+   "stl": "stl/end_cap_B.stl",
+   "color": [
+    0.62,
+    0.66,
+    0.72
+   ],
+   "metallic": true,
+   "side": "rotor",
+   "layer": "cap_B",
+   "z_range": [
+    81.45725718307455,
+    98.51365091535315
+   ],
+   "mass_kg": 0.303
+  },
+  {
+   "name": "bearing_B",
+   "stl": "stl/bearing_B.stl",
+   "color": [
+    0.55,
+    0.57,
+    0.6
+   ],
+   "metallic": true,
+   "side": "rotor",
+   "layer": "cap_B",
+   "z_range": [
+    85.48769178779634,
+    98.51230821220366
+   ],
+   "mass_kg": 0.0664
+  }
+ ]
+}

@@ -1,0 +1,352 @@
+1
+00:00:00,000 --> 00:00:10,181
+This video covers the three motors from our programme that are ready for real work, as published in open hardware release v1.0.0.
+
+2
+00:00:10,181 --> 00:00:17,441
+First, A2-S: a single-stage axial-flux magnet motor for 24/7 HVAC and industrial fan drives.
+
+3
+00:00:17,441 --> 00:00:26,359
+Second, the S-series: the same discs stacked two, three or four deep, S1, S2 and S3, from 4.28 to 8.42 kilowatts.
+
+4
+00:00:26,359 --> 00:00:32,752
+Third, R4: a magnet-free reluctance motor for hot, harsh or rare-earth-free duty.
+
+5
+00:00:32,752 --> 00:00:38,119
+One thing first: all performance values in this video are simulated.
+
+6
+00:00:38,119 --> 00:00:41,591
+No prototype has been built or measured yet.
+
+7
+00:00:42,141 --> 00:00:45,716
+A2-S is an axial-flux motor with an outer drum rotor.
+
+8
+00:00:45,716 --> 00:00:48,684
+Two stator discs sit on a fixed hollow axle.
+
+9
+00:00:48,684 --> 00:00:59,005
+Each disc has 24 straight-sided teeth of laminated steel with one coil per tooth, and each tooth extends 1.0 millimetre past its coil at both faces, with
+
+10
+00:00:59,005 --> 00:01:02,918
+no overhanging shoe, so the air-gap faces carry no copper.
+
+11
+00:01:02,918 --> 00:01:07,505
+Between the two stators turns one rotor disc of 20 plain iron poles.
+
+12
+00:01:07,505 --> 00:01:14,655
+The only magnets are on the two end caps, backed by iron, and a plain cylindrical drum joins the end caps.
+
+13
+00:01:14,655 --> 00:01:21,131
+So the magnet flux runs straight through the whole stack: magnet, stator, rotor, stator, magnet.
+
+14
+00:01:21,681 --> 00:01:25,406
+Each stator disc is a single casting of mineral-filled epoxy.
+
+15
+00:01:25,406 --> 00:01:34,688
+Its webs grow from the hub ring and stop 1.0 millimetre short of the outer rim; the potting fills that gap and bonds rim, webs, teeth and coils into one
+
+16
+00:01:34,688 --> 00:01:37,009
+rigid disc, cured at room temperature.
+
+17
+00:01:37,009 --> 00:01:45,803
+An aluminium hub spider carries the coil heat into the axle, and a heat pipe in the axle bore takes it on to a finned heatsink at the mount end.
+
+18
+00:01:46,353 --> 00:01:50,216
+Here the stack is unrolled and slowed down fifteen hundred times.
+
+19
+00:01:50,216 --> 00:01:56,040
+Red coils are making a north pole, blue ones a south pole, and the colour strength is the current.
+
+20
+00:01:56,040 --> 00:02:04,776
+A six-phase inverter feeds two three-phase sets thirty electrical degrees apart, so the north and south pattern slides along at exactly the rotor's
+
+21
+00:02:04,776 --> 00:02:05,132
+speed.
+
+22
+00:02:05,132 --> 00:02:09,590
+Each iron pole is always pulled towards the next opposite pole ahead of it.
+
+23
+00:02:09,590 --> 00:02:14,106
+Nothing touches and nothing switches mechanically: only the currents change.
+
+24
+00:02:14,656 --> 00:02:16,814
+The numbers, all simulated.
+
+25
+00:02:16,814 --> 00:02:22,807
+22.4 newton metres from 11.24 kilograms is 1.99 newton metres per kilogram.
+
+26
+00:02:22,807 --> 00:02:33,194
+The motor is 94.8 percent efficient, and 93.4 percent with its 400 volt drive, above the IE5 level of 92.6 percent for this power.
+
+27
+00:02:33,194 --> 00:02:37,989
+Torque ripple is only 7.5 percent, so it should run quietly.
+
+28
+00:02:37,989 --> 00:02:50,215
+The weak points: it needs about 0.28 kilograms of rare-earth magnets, a two- bridge six-phase inverter, and air cooling limits continuous torque to about
+
+29
+00:02:50,215 --> 00:02:51,493
+1.5 times rated.
+
+30
+00:02:52,043 --> 00:02:56,954
+Its job: commercial HVAC fans and pumps running around the clock.
+
+31
+00:02:56,954 --> 00:03:08,438
+A fan's torque falls with the square of speed, so the motor lives at part load, and A2-S stays above 93 percent system efficiency from 60 to 100 percent
+
+32
+00:03:08,438 --> 00:03:08,891
+speed.
+
+33
+00:03:08,891 --> 00:03:15,389
+Its outer drum carries the impeller directly and the flat stack fits in the fan inlet.
+
+34
+00:03:15,389 --> 00:03:27,024
+The magnet pull would push the rotor to one side, so the two 6006 bearings are preloaded to 106 newtons, and with long-life grease and airflow cooling the
+
+35
+00:03:27,024 --> 00:03:32,237
+simulated life check passes 50,000 hours even at constant full speed.
+
+36
+00:03:32,237 --> 00:03:43,721
+Two versions: three-phase 400 volts at 3.51 kilowatts, and single-phase 230 volts, capped at 15 amps for a 16 amp breaker, giving 3.16 kilowatts at 1447
+
+37
+00:03:43,721 --> 00:03:44,023
+rpm.
+
+38
+00:03:44,573 --> 00:03:55,355
+The S-series reuses the A2-S teeth, coils, carriers, rotor poles, end caps and bearings, and simply stacks more of them: two plus one, three plus two, or
+
+39
+00:03:55,355 --> 00:03:56,905
+four plus three discs.
+
+40
+00:03:56,905 --> 00:04:01,274
+Only the axle, the drum length and the number of discs change.
+
+41
+00:04:01,274 --> 00:04:11,985
+Every rotor disc now carries a 1.0 millimetre N40EH magnet on both faces of each iron pole and has no back iron of its own, so each stage brings its own
+
+42
+00:04:11,985 --> 00:04:13,113
+magnet strength.
+
+43
+00:04:13,113 --> 00:04:16,002
+Back iron stays only in the two end caps.
+
+44
+00:04:16,552 --> 00:04:22,983
+In the unrolled four-plus-three stack you can see the same six-phase switching running in every stator at once.
+
+45
+00:04:22,983 --> 00:04:31,788
+The flux goes straight through all the discs in series, and the face magnets on each rotor disc top it up at every stage, so torque grows almost in step
+
+46
+00:04:31,788 --> 00:04:33,295
+with the number of stages.
+
+47
+00:04:33,845 --> 00:04:48,835
+At 1500 rpm, S1 gives 27.2 newton metres and 4.28 kilowatts, S2 40.4 and 6.35, and S3 53.6 and 8.42, from 11.09, 16.54 and 18.42 kilograms, all from one
+
+48
+00:04:48,835 --> 00:04:50,018
+tooling set.
+
+49
+00:04:50,018 --> 00:05:04,417
+That is 2.45, 2.44 and 2.91 newton metres per kilogram, at 96.1 percent simulated motor efficiency, with torque ripple of 4.6, 4.6 and 4.7 percent
+
+50
+00:05:04,417 --> 00:05:06,488
+against 7.5 for A2-S.
+
+51
+00:05:06,488 --> 00:05:21,774
+The costs: more magnet, up to 0.79 kilograms, and the thin face magnets need a high-coercivity grade, N40EH, to survive twice rated current at 120 degrees.
+
+52
+00:05:21,774 --> 00:05:30,354
+And the middle stators are buried, so heat must leave through the aluminium hub spider.
+
+53
+00:05:30,904 --> 00:05:37,860
+The thermal check with fan airflow decides the roles, and the limit is bearing temperature.
+
+54
+00:05:37,860 --> 00:05:49,630
+To keep the bearings at 60 degrees around the clock, S1 needs a 1.4 watt per kelvin finned axle heatsink and S2 needs 3.6, both met by their fin packs, so
+
+55
+00:05:49,630 --> 00:05:53,146
+S1 and S2 are 24/7 HVAC and industrial drives.
+
+56
+00:05:53,146 --> 00:06:04,840
+S3 would need 5.8, so it is built without a fin pack and goes to intermittent or liquid-cooled jobs: marine propulsion, light EVs and traction, where its
+
+57
+00:06:04,840 --> 00:06:07,133
+107 newton metre peak matters.
+
+58
+00:06:07,133 --> 00:06:12,178
+Bearing preload rises with the stack, to 126, 163 and 197 newtons.
+
+59
+00:06:12,178 --> 00:06:20,126
+The same discs can be wound for 48 volts with parallel paths, or for 400 volts with all coils in series.
+
+60
+00:06:20,676 --> 00:06:24,588
+R4 is a twelve-eight switched reluctance motor with no magnets.
+
+61
+00:06:24,588 --> 00:06:30,547
+Twelve stator poles each carry a simple coil, and the eight-pole rotor is plain laminated steel.
+
+62
+00:06:30,547 --> 00:06:38,742
+Each phase in turn pulls the nearest rotor poles into line, then switches off just before alignment while the next phase takes over.
+
+63
+00:06:38,742 --> 00:06:47,930
+The radial air gap is only 0.3 millimetres and the poles are short, so very little flux leaks: the aligned flux is several times the unaligned flux.
+
+64
+00:06:48,480 --> 00:06:56,016
+Slowed down: one phase at a time lights up, its flux loops through the rotor, and the rotor steps from phase A to C to B.
+
+65
+00:06:56,566 --> 00:07:08,224
+In the same 210 millimetre envelope as our earlier reluctance motors, R4 makes 18.2 newton metres from 17.4 kilograms, 1.05 newton metres per kilogram, at
+
+66
+00:07:08,224 --> 00:07:14,886
+92.6 percent simulated motor efficiency, and 91 percent with its silicon- carbide drive.
+
+67
+00:07:14,886 --> 00:07:21,246
+Its aligned to unaligned flux ratio is 4.8, three times better than the flap motors.
+
+68
+00:07:21,246 --> 00:07:26,999
+It beat the synchronous reluctance candidate, which made 12.9 newton metres.
+
+69
+00:07:26,999 --> 00:07:38,279
+Strengths: no magnets, so no rare earths, no demagnetisation and no voltage when it is spun unpowered, and an all-steel rotor that tolerates heat and
+
+70
+00:07:38,279 --> 00:07:38,734
+speed.
+
+71
+00:07:38,734 --> 00:07:47,515
+Weaknesses: 53% of A2-S's torque per kilogram, and torque ripple of 90 percent, or 69 percent at a smoother setting.
+
+72
+00:07:47,515 --> 00:07:55,010
+Phase-overlap current shaping can cancel the ripple, but on a 540 volt bus only up to about 60 rpm.
+
+73
+00:07:55,560 --> 00:08:05,829
+R4 fits where magnets are a liability and some vibration is acceptable: hot process fans and pumps, kiln and oven drives, high-speed blowers, mining and
+
+74
+00:08:05,829 --> 00:08:10,559
+oil-and-gas pumps, and buyers who need a rare-earth-free supply chain.
+
+75
+00:08:10,559 --> 00:08:18,125
+An all-steel rotor cannot demagnetise, and with class-220 insulation the machine can run well above 150 degrees.
+
+76
+00:08:18,125 --> 00:08:25,016
+With no magnets there is no voltage at the terminals if the load drives it, which keeps faults simple.
+
+77
+00:08:25,016 --> 00:08:28,732
+It is not the choice for quiet HVAC: that remains A2-S.
+
+78
+00:08:29,282 --> 00:08:30,280
+Side by side.
+
+79
+00:08:30,280 --> 00:08:34,272
+A2-S is the efficient, quiet 3.5 kilowatt workhorse.
+
+80
+00:08:34,272 --> 00:08:38,571
+The S-series scales the same parts up to 8.42 kilowatts.
+
+81
+00:08:38,571 --> 00:08:44,559
+R4 gives up torque per kilogram to drop the magnets entirely and survive heat.
+
+82
+00:08:44,559 --> 00:08:54,386
+Pick by the job: around-the-clock fans, A2-S; more power from the same tooling, the S-series; hot, harsh or rare-earth-free, R4.
+
+83
+00:08:54,936 --> 00:09:02,041
+The same comparison as charts: torque per kilogram, efficiency, and torque ripple, one measure per panel.
+
+84
+00:09:02,591 --> 00:09:12,671
+Everything in this video is open hardware: CAD, lamination drawings, bills of materials, the winding guide, and the simulation scripts and results.
+
+85
+00:09:12,671 --> 00:09:23,231
+Hardware files are under the CERN Open Hardware Licence, weakly reciprocal, version 2; code under the MIT licence; and documents and videos under Creative
+
+86
+00:09:23,231 --> 00:09:24,877
+Commons Attribution 4.0.
+
+87
+00:09:24,877 --> 00:09:29,060
+The repository and the archived release are linked on screen.
+
+88
+00:09:29,060 --> 00:09:35,163
+And once more: all performance values are simulated, and no prototype has been built yet.
+

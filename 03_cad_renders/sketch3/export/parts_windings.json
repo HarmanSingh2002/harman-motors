@@ -1,0 +1,65 @@
+{
+ "script": "windings",
+ "layers": [
+  "cap_A",
+  "rotor",
+  "stator",
+  "cap_B"
+ ],
+ "explode_center": "stator",
+ "section_angle_deg": 5.0,
+ "radial_sections": [
+  [
+   "radial_section",
+   73.6
+  ],
+  [
+   "radial_section_magnets",
+   94.89999999999999
+  ]
+ ],
+ "parts": [
+  {
+   "name": "coil_phase_A",
+   "stl": "stl/coil_phase_A.stl",
+   "color": [
+    0.93,
+    0.68,
+    0.1
+   ],
+   "metallic": true,
+   "side": "stator",
+   "layer": "stator",
+   "volume_mm3": 33923.2,
+   "mass_kg": 0.1672
+  },
+  {
+   "name": "coil_phase_B",
+   "stl": "stl/coil_phase_B.stl",
+   "color": [
+    0.15,
+    0.62,
+    0.35
+   ],
+   "metallic": true,
+   "side": "stator",
+   "layer": "stator",
+   "volume_mm3": 33923.2,
+   "mass_kg": 0.1672
+  },
+  {
+   "name": "coil_phase_C",
+   "stl": "stl/coil_phase_C.stl",
+   "color": [
+    0.5,
+    0.32,
+    0.8
+   ],
+   "metallic": true,
+   "side": "stator",
+   "layer": "stator",
+   "volume_mm3": 33923.2,
+   "mass_kg": 0.1672
+  }
+ ]
+}

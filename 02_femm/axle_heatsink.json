@@ -1,0 +1,53 @@
+{
+ "a2s": {
+  "target_W_per_K": 2.1,
+  "n_fins": 5,
+  "fin_D_mm": 170.0,
+  "fin_t_mm": 1.5,
+  "pitch_mm": 7.0,
+  "length_mm": 41.0,
+  "fin_mass_kg": 0.43157943237955154,
+  "G_total": 2.3844886539131123,
+  "G_radial": 5.935777038641887,
+  "G_pipe": 20.0,
+  "G_base": 30.0,
+  "G_fins": 5.9675180773468846,
+  "fin_area_m2": 0.2131256456195316,
+  "heat_pipe": "\u00d814 sintered copper-water, R 0.05 K/W",
+  "meets": true
+ },
+ "s1": {
+  "target_W_per_K": 1.4,
+  "n_fins": 3,
+  "fin_D_mm": 170.0,
+  "fin_t_mm": 1.5,
+  "pitch_mm": 7.0,
+  "length_mm": 27.0,
+  "fin_mass_kg": 0.2589476594277309,
+  "G_total": 1.882909293856015,
+  "G_radial": 5.935777038641887,
+  "G_pipe": 20.0,
+  "G_base": 30.0,
+  "G_fins": 3.580510846408131,
+  "fin_area_m2": 0.12787538737171897,
+  "heat_pipe": "\u00d814 sintered copper-water, R 0.05 K/W",
+  "meets": true
+ },
+ "s2": {
+  "target_W_per_K": 3.6,
+  "n_fins": 15,
+  "fin_D_mm": 170.0,
+  "fin_t_mm": 1.5,
+  "pitch_mm": 7.0,
+  "length_mm": 111.0,
+  "fin_mass_kg": 1.2947382971386545,
+  "G_total": 3.9760707710374,
+  "G_radial": 8.90366555796283,
+  "G_pipe": 20.0,
+  "G_base": 30.0,
+  "G_fins": 17.902554232040654,
+  "fin_area_m2": 0.6393769368585948,
+  "heat_pipe": "\u00d814 sintered copper-water, R 0.05 K/W",
+  "meets": true
+ }
+}

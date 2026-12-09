@@ -1,0 +1,181 @@
+{
+ "script": "stator",
+ "layers": [
+  "mount",
+  "cap_A",
+  "end_A",
+  "stator_1",
+  "rotor_2",
+  "stator_3",
+  "end_B",
+  "cap_B",
+  "shell"
+ ],
+ "explode_center": "rotor_2",
+ "shell_explode": true,
+ "section_angle_deg": 7.5,
+ "parts": [
+  {
+   "name": "axle",
+   "stl": "stl/axle.stl",
+   "color": [
+    0.75,
+    0.77,
+    0.8
+   ],
+   "metallic": true,
+   "side": "stator",
+   "layer": "stator_3",
+   "volume_mm3": 45945.8,
+   "z_range": [
+    -34.01,
+    83.01
+   ],
+   "r_max": 15.01
+  },
+  {
+   "name": "stator_1_cores",
+   "stl": "stl/stator_1_cores.stl",
+   "color": [
+    0.42,
+    0.45,
+    0.5
+   ],
+   "metallic": true,
+   "side": "stator",
+   "layer": "stator_1",
+   "volume_mm3": 150338.6,
+   "z_range": [
+    7.968,
+    28.032
+   ],
+   "r_max": 81.939
+  },
+  {
+   "name": "stator_1_carrier",
+   "stl": "stl/stator_1_carrier.stl",
+   "color": [
+    0.8,
+    0.74,
+    0.55
+   ],
+   "metallic": false,
+   "side": "stator",
+   "layer": "stator_1",
+   "volume_mm3": 107795.8,
+   "z_range": [
+    7.94,
+    28.06
+   ],
+   "r_max": 89.062
+  },
+  {
+   "name": "stator_3_cores",
+   "stl": "stl/stator_3_cores.stl",
+   "color": [
+    0.42,
+    0.45,
+    0.5
+   ],
+   "metallic": true,
+   "side": "stator",
+   "layer": "stator_3",
+   "volume_mm3": 150338.6,
+   "z_range": [
+    42.968,
+    63.032
+   ],
+   "r_max": 81.939
+  },
+  {
+   "name": "stator_3_carrier",
+   "stl": "stl/stator_3_carrier.stl",
+   "color": [
+    0.8,
+    0.74,
+    0.55
+   ],
+   "metallic": false,
+   "side": "stator",
+   "layer": "stator_3",
+   "volume_mm3": 107795.8,
+   "z_range": [
+    42.94,
+    63.06
+   ],
+   "r_max": 89.062
+  },
+  {
+   "name": "rotor_2_axle_rail",
+   "stl": "stl/rotor_2_axle_rail.stl",
+   "color": [
+    0.72,
+    0.52,
+    0.25
+   ],
+   "metallic": false,
+   "side": "stator",
+   "layer": "rotor_2",
+   "volume_mm3": 25976.6,
+   "z_range": [
+    27.978,
+    43.022
+   ],
+   "r_max": 31.022
+  },
+  {
+   "name": "axle_spacer_A",
+   "stl": "stl/axle_spacer_A.stl",
+   "color": [
+    0.75,
+    0.77,
+    0.8
+   ],
+   "metallic": true,
+   "side": "stator",
+   "layer": "end_A",
+   "volume_mm3": 933.1,
+   "z_range": [
+    4.987,
+    8.013
+   ],
+   "r_max": 18.013
+  },
+  {
+   "name": "axle_spacer_B",
+   "stl": "stl/axle_spacer_B.stl",
+   "color": [
+    0.75,
+    0.77,
+    0.8
+   ],
+   "metallic": true,
+   "side": "stator",
+   "layer": "end_B",
+   "volume_mm3": 933.1,
+   "z_range": [
+    62.987,
+    66.013
+   ],
+   "r_max": 18.013
+  },
+  {
+   "name": "ipt_tx_ferrite",
+   "stl": "stl/ipt_tx_ferrite.stl",
+   "color": [
+    0.16,
+    0.16,
+    0.18
+   ],
+   "metallic": false,
+   "side": "stator",
+   "layer": "mount",
+   "volume_mm3": 27143.4,
+   "z_range": [
+    -13.555,
+    -11.445
+   ],
+   "r_max": 78.055
+  }
+ ]
+}

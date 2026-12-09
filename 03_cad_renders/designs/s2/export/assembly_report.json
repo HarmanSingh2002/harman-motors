@@ -1,0 +1,10 @@
+{
+ "parts": 77,
+ "pairs_checked": 2775,
+ "clashes": [],
+ "mass_kg": {
+  "stator": 10.85,
+  "rotor": 5.69
+ },
+ "mass_total_kg": 16.54
+}

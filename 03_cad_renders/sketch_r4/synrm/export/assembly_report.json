@@ -1,0 +1,24 @@
+{
+ "kind": "synrm",
+ "parts": 12,
+ "clashes": [],
+ "running_clashes": [],
+ "mass_kg": {
+  "stator_core": 5.4738,
+  "coils_A": 0.3498,
+  "coils_B": 0.3498,
+  "coils_C": 0.3498,
+  "end_windings": 1.9916,
+  "rotor_core": 3.46,
+  "shaft": 1.082,
+  "housing": 0.9216,
+  "end_shield_A": 0.5366,
+  "bearing_A": 0.0797,
+  "end_shield_B": 0.5366,
+  "bearing_B": 0.0797
+ },
+ "mass_total_kg": 15.21,
+ "OD_mm": 210.0,
+ "length_overall_mm": 118.0,
+ "L_active_mm": 52.0
+}

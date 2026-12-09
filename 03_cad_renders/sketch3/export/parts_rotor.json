@@ -1,0 +1,163 @@
+{
+ "script": "rotor",
+ "layers": [
+  "cap_A",
+  "rotor",
+  "stator",
+  "cap_B"
+ ],
+ "explode_center": "stator",
+ "section_angle_deg": 5.0,
+ "radial_sections": [
+  [
+   "radial_section",
+   73.6
+  ],
+  [
+   "radial_section_magnets",
+   94.89999999999999
+  ]
+ ],
+ "parts": [
+  {
+   "name": "rotor_shell_ring1",
+   "stl": "stl/rotor_shell_ring1.stl",
+   "color": [
+    0.3,
+    0.32,
+    0.36
+   ],
+   "metallic": true,
+   "side": "rotor",
+   "layer": "rotor",
+   "volume_mm3": 595601.2,
+   "mass_kg": 4.5563
+  },
+  {
+   "name": "magnets_N_ring1",
+   "stl": "stl/magnets_N_ring1.stl",
+   "color": [
+    0.8,
+    0.15,
+    0.15
+   ],
+   "metallic": false,
+   "side": "rotor",
+   "layer": "rotor",
+   "volume_mm3": 10136.7,
+   "mass_kg": 0.076
+  },
+  {
+   "name": "magnets_S_ring1",
+   "stl": "stl/magnets_S_ring1.stl",
+   "color": [
+    0.13,
+    0.3,
+    0.68
+   ],
+   "metallic": false,
+   "side": "rotor",
+   "layer": "rotor",
+   "volume_mm3": 10136.7,
+   "mass_kg": 0.076
+  },
+  {
+   "name": "rotor_shell_ring2",
+   "stl": "stl/rotor_shell_ring2.stl",
+   "color": [
+    0.3,
+    0.32,
+    0.36
+   ],
+   "metallic": true,
+   "side": "rotor",
+   "layer": "rotor",
+   "volume_mm3": 595601.2,
+   "mass_kg": 4.5563
+  },
+  {
+   "name": "magnets_N_ring2",
+   "stl": "stl/magnets_N_ring2.stl",
+   "color": [
+    0.8,
+    0.15,
+    0.15
+   ],
+   "metallic": false,
+   "side": "rotor",
+   "layer": "rotor",
+   "volume_mm3": 10136.7,
+   "mass_kg": 0.076
+  },
+  {
+   "name": "magnets_S_ring2",
+   "stl": "stl/magnets_S_ring2.stl",
+   "color": [
+    0.13,
+    0.3,
+    0.68
+   ],
+   "metallic": false,
+   "side": "rotor",
+   "layer": "rotor",
+   "volume_mm3": 10136.7,
+   "mass_kg": 0.076
+  },
+  {
+   "name": "rotor_shell_ring3",
+   "stl": "stl/rotor_shell_ring3.stl",
+   "color": [
+    0.3,
+    0.32,
+    0.36
+   ],
+   "metallic": true,
+   "side": "rotor",
+   "layer": "rotor",
+   "volume_mm3": 595601.2,
+   "mass_kg": 4.5563
+  },
+  {
+   "name": "magnets_N_ring3",
+   "stl": "stl/magnets_N_ring3.stl",
+   "color": [
+    0.8,
+    0.15,
+    0.15
+   ],
+   "metallic": false,
+   "side": "rotor",
+   "layer": "rotor",
+   "volume_mm3": 10136.7,
+   "mass_kg": 0.076
+  },
+  {
+   "name": "magnets_S_ring3",
+   "stl": "stl/magnets_S_ring3.stl",
+   "color": [
+    0.13,
+    0.3,
+    0.68
+   ],
+   "metallic": false,
+   "side": "rotor",
+   "layer": "rotor",
+   "volume_mm3": 10136.7,
+   "mass_kg": 0.076
+  },
+  {
+   "name": "rotor_can",
+   "stl": "stl/rotor_can.stl",
+   "color": [
+    0.62,
+    0.66,
+    0.72
+   ],
+   "metallic": true,
+   "side": "rotor",
+   "layer": "rotor",
+   "volume_mm3": 174354.1,
+   "mass_kg": 0.4708
+  }
+ ]
+}

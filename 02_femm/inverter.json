@@ -1,0 +1,234 @@
+{
+ "a2t": {
+  "I_rated_rms": 60.0,
+  "I_peak_rms": 120.0,
+  "L_min_uH": 35.671532275328005,
+  "R_phase_mohm": 9.520342310296163,
+  "f_elec_top_Hz": 800.0,
+  "P_rated_W": 3201.202488685203,
+  "I_dc_rated_A": 71.71152528416674,
+  "options": {
+   "Si 100 V TOLL": {
+    "f_sw_kHz": 20.0,
+    "pulses_per_elec_cycle": 25.0,
+    "ripple_pp_A": 10.092081192962707,
+    "ripple_pct_of_rated_pk": 11.89363174638192,
+    "ripple_cu_loss_W": 0.24241196076145072,
+    "devices_per_switch": 2,
+    "devices_total": 12,
+    "loss_rated_W": 20.046986377277918,
+    "loss_peak_W": 65.14997275455583,
+    "eff_rated": 0.9937766427181525,
+    "cap_ripple_rms_A": 25.622846066334343,
+    "cap_ripple_rms_peak_A": 51.24569213266869,
+    "C_bus_uF": 1060.6601717798214
+   },
+   "GaN 100 V": {
+    "f_sw_kHz": 80.0,
+    "pulses_per_elec_cycle": 100.0,
+    "ripple_pp_A": 2.523020298240677,
+    "ripple_pct_of_rated_pk": 2.97340793659548,
+    "ripple_cu_loss_W": 0.01515074754759067,
+    "devices_per_switch": 2,
+    "devices_total": 12,
+    "loss_rated_W": 17.77379182636675,
+    "loss_peak_W": 63.627583652733506,
+    "eff_rated": 0.9944784334280518,
+    "cap_ripple_rms_A": 25.622846066334343,
+    "cap_ripple_rms_peak_A": 51.24569213266869,
+    "C_bus_uF": 265.16504294495536
+   }
+  },
+  "series_parallel": {
+   "switches": 9,
+   "solid-state": {
+    "loss_series_W": 25.919999999999998,
+    "loss_parallel_W": 12.959999999999999
+   },
+   "contactor": {
+    "loss_series_W": 1.6199999999999999,
+    "loss_parallel_W": 0.8099999999999999
+   },
+   "changeover": "at zero current, ~5-20 ms torque gap (contactor)"
+  },
+  "dual_inverter": {
+   "I_rated_rms_each": 30.0,
+   "I_peak_rms_each": 60.0,
+   "note": "same total silicon as one bridge; one bridge alone gives ~50 % torque (fault tolerance); with the 15 deg six-phase winding +3.6 % torque"
+  }
+ },
+ "h3": {
+  "I_rated_rms": 120.0,
+  "I_peak_rms": 240.0,
+  "L_min_uH": 8.515241284115051,
+  "R_phase_mohm": 3.5701283663610615,
+  "f_elec_top_Hz": 800.0,
+  "P_rated_W": 5675.62806462926,
+  "I_dc_rated_A": 127.14220574886333,
+  "options": {
+   "Si 100 V TOLL": {
+    "f_sw_kHz": 20.0,
+    "pulses_per_elec_cycle": 25.0,
+    "ripple_pp_A": 42.277134374520905,
+    "ripple_pct_of_rated_pk": 24.912040337798846,
+    "ripple_cu_loss_W": 1.5952726702465858,
+    "devices_per_switch": 3,
+    "devices_total": 18,
+    "loss_rated_W": 48.301972754555834,
+    "loss_peak_W": 164.42794550911165,
+    "eff_rated": 0.9915613970752457,
+    "cap_ripple_rms_A": 64.45655178131737,
+    "cap_ripple_rms_peak_A": 128.91310356263475,
+    "C_bus_uF": 2121.320343559643
+   },
+   "GaN 100 V": {
+    "f_sw_kHz": 80.0,
+    "pulses_per_elec_cycle": 100.0,
+    "ripple_pp_A": 10.569283593630226,
+    "ripple_pct_of_rated_pk": 6.2280100844497115,
+    "ripple_cu_loss_W": 0.09970454189041161,
+    "devices_per_switch": 4,
+    "devices_total": 24,
+    "loss_rated_W": 35.5475836527335,
+    "loss_peak_W": 127.25516730546701,
+    "eff_rated": 0.9937757852600055,
+    "cap_ripple_rms_A": 64.45655178131737,
+    "cap_ripple_rms_peak_A": 128.91310356263475,
+    "C_bus_uF": 530.3300858899107
+   }
+  },
+  "series_parallel": {
+   "switches": 9,
+   "solid-state": {
+    "loss_series_W": 103.67999999999999,
+    "loss_parallel_W": 51.839999999999996
+   },
+   "contactor": {
+    "loss_series_W": 6.4799999999999995,
+    "loss_parallel_W": 3.2399999999999998
+   },
+   "changeover": "at zero current, ~5-20 ms torque gap (contactor)"
+  },
+  "dual_inverter": {
+   "I_rated_rms_each": 60.0,
+   "I_peak_rms_each": 120.0,
+   "note": "same total silicon as one bridge; one bridge alone gives ~50 % torque (fault tolerance); with the 15 deg six-phase winding +3.6 % torque"
+  }
+ },
+ "ev1": {
+  "I_rated_rms": 129.9375,
+  "I_peak_rms": 259.875,
+  "L_min_uH": 36.9055702534582,
+  "R_phase_mohm": 5.709860718816182,
+  "f_elec_top_Hz": 373.3333333333333,
+  "P_rated_W": 6396.7809841993785,
+  "I_dc_rated_A": 143.2970650582298,
+  "options": {
+   "Si 100 V TOLL": {
+    "f_sw_kHz": 20.0,
+    "pulses_per_elec_cycle": 53.57142857142858,
+    "ripple_pp_A": 9.754625047861616,
+    "ripple_pct_of_rated_pk": 5.30836865360277,
+    "ripple_cu_loss_W": 0.13582718002877014,
+    "devices_per_switch": 3,
+    "devices_total": 18,
+    "loss_rated_W": 55.29366424829249,
+    "loss_peak_W": 190.333347246585,
+    "eff_rated": 0.9914300953939527,
+    "cap_ripple_rms_A": 59.8115188963308,
+    "cap_ripple_rms_peak_A": 119.6230377926616,
+    "C_bus_uF": 2296.9921845106755
+   },
+   "GaN 100 V": {
+    "f_sw_kHz": 80.0,
+    "pulses_per_elec_cycle": 214.2857142857143,
+    "ripple_pp_A": 2.438656261965404,
+    "ripple_pct_of_rated_pk": 1.3270921634006925,
+    "ripple_cu_loss_W": 0.008489198751798134,
+    "devices_per_switch": 5,
+    "devices_total": 30,
+    "loss_rated_W": 34.42464901772549,
+    "loss_peak_W": 121.52661022295096,
+    "eff_rated": 0.9946472479685733,
+    "cap_ripple_rms_A": 59.8115188963308,
+    "cap_ripple_rms_peak_A": 119.6230377926616,
+    "C_bus_uF": 574.2480461276689
+   }
+  },
+  "series_parallel": {
+   "switches": 9,
+   "solid-state": {
+    "loss_series_W": 121.56302812499999,
+    "loss_parallel_W": 60.781514062499994
+   },
+   "contactor": {
+    "loss_series_W": 7.597689257812499,
+    "loss_parallel_W": 3.7988446289062496
+   },
+   "changeover": "at zero current, ~5-20 ms torque gap (contactor)"
+  },
+  "dual_inverter": {
+   "I_rated_rms_each": 64.96875,
+   "I_peak_rms_each": 129.9375,
+   "note": "same total silicon as one bridge; one bridge alone gives ~50 % torque (fault tolerance); with the 15 deg six-phase winding +3.6 % torque"
+  }
+ },
+ "a2s": {
+  "I_rated_rms": 36.477818181818186,
+  "I_peak_rms": 72.95563636363637,
+  "L_min_uH": 61.78225323936887,
+  "R_phase_mohm": 15.999464160358835,
+  "f_elec_top_Hz": 800.0,
+  "P_rated_W": 3511.239189699273,
+  "I_dc_rated_A": 78.65679188394428,
+  "options": {
+   "Si 100 V TOLL": {
+    "f_sw_kHz": 20.0,
+    "pulses_per_elec_cycle": 25.0,
+    "ripple_pp_A": 5.826916001351031,
+    "ripple_pct_of_rated_pk": 11.295225491346391,
+    "ripple_cu_loss_W": 0.27161450402611004,
+    "devices_per_switch": 1,
+    "devices_total": 12,
+    "loss_rated_W": 27.591788411945817,
+    "loss_peak_W": 92.64175593989826,
+    "eff_rated": 0.9922031347123924,
+    "cap_ripple_rms_A": 18.44866899518731,
+    "cap_ripple_rms_peak_A": 36.89733799037462,
+    "C_bus_uF": 644.8428149813395
+   },
+   "GaN 100 V": {
+    "f_sw_kHz": 80.0,
+    "pulses_per_elec_cycle": 100.0,
+    "ripple_pp_A": 1.4567290003377578,
+    "ripple_pct_of_rated_pk": 2.823806372836598,
+    "ripple_cu_loss_W": 0.016975906501631877,
+    "devices_per_switch": 2,
+    "devices_total": 24,
+    "loss_rated_W": 14.918942822950633,
+    "loss_peak_W": 50.595732667071516,
+    "eff_rated": 0.995769065860844,
+    "cap_ripple_rms_A": 18.44866899518731,
+    "cap_ripple_rms_peak_A": 36.89733799037462,
+    "C_bus_uF": 161.21070374533488
+   }
+  },
+  "series_parallel": {
+   "switches": 18,
+   "solid-state": {
+    "loss_series_W": 19.161089558003308,
+    "loss_parallel_W": 9.580544779001654
+   },
+   "contactor": {
+    "loss_series_W": 1.1975680973752068,
+    "loss_parallel_W": 0.5987840486876034
+   },
+   "changeover": "at zero current, ~5-20 ms torque gap (contactor)"
+  },
+  "dual_inverter": {
+   "I_rated_rms_each": 18.238909090909093,
+   "I_peak_rms_each": 36.477818181818186,
+   "note": "same total silicon as one bridge; one bridge alone gives ~50 % torque (fault tolerance); with the 15 deg six-phase winding +3.6 % torque"
+  }
+ }
+}

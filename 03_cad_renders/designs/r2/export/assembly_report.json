@@ -1,0 +1,31 @@
+{
+ "parts": 34,
+ "clashes": [],
+ "running_clashes": [],
+ "mass_kg": {
+  "stator": 4.254,
+  "rotor": 4.91
+ },
+ "mass_by_material": {
+  "core": 3.386,
+  "back_iron": 1.372,
+  "alu": 0.777,
+  "alu_fixed": 0.62,
+  "stainless": 0.382,
+  "field": 0.366,
+  "phase_B": 0.331,
+  "phase_C": 0.331,
+  "phase_A": 0.331,
+  "pm_s": 0.257,
+  "pm_n": 0.257,
+  "halbach_t": 0.214,
+  "rail": 0.139,
+  "carrier_s": 0.138,
+  "ferrite": 0.11,
+  "ipt_coil": 0.087,
+  "race": 0.049,
+  "pcb": 0.013,
+  "ball": 0.005
+ },
+ "mass_total_kg": 9.16
+}

@@ -1,0 +1,79 @@
+part,qty,material_grade,side,mass_kg
+axle,1,"17-4PH stainless, condition H1150",stator,0.9962
+stator_1_cores,24,"M-19 non-oriented electrical steel, 0.35 mm (29 Ga), C5 coating",stator,1.4196
+stator_1_carrier,2,"mineral-filled cast epoxy, non-laminated, no fibres; webs anchored to the hub ring only",stator,0.094
+stator_1_hub,1,6061-T6 aluminium (heatsink fins: 6063-T5),stator,0.2586
+stator_3_cores,24,"M-19 non-oriented electrical steel, 0.35 mm (29 Ga), C5 coating",stator,1.4196
+stator_3_carrier,2,"mineral-filled cast epoxy, non-laminated, no fibres; webs anchored to the hub ring only",stator,0.094
+stator_3_hub,1,6061-T6 aluminium (heatsink fins: 6063-T5),stator,0.2586
+stator_5_cores,24,"M-19 non-oriented electrical steel, 0.35 mm (29 Ga), C5 coating",stator,1.4196
+stator_5_carrier,2,"mineral-filled cast epoxy, non-laminated, no fibres; webs anchored to the hub ring only",stator,0.094
+stator_5_hub,1,6061-T6 aluminium (heatsink fins: 6063-T5),stator,0.2586
+rotor_2_axle_rail,1,"PEEK, bronze-filled",stator,0.0229
+rotor_2_thrust_pads,12,pad,stator,0.0009
+rotor_4_axle_rail,1,"PEEK, bronze-filled",stator,0.0229
+rotor_4_thrust_pads,12,pad,stator,0.0009
+axle_spacer_A,1,"17-4PH stainless, condition H1150",stator,0.0024
+axle_spacer_B,1,"17-4PH stainless, condition H1150",stator,0.0024
+back_iron_A,1,"M-19 strip 0.36 mm, tape-wound and bonded (end-cap return yoke)",rotor,0.8454
+pm_A_north,80,"sintered NdFeB N40EH, Ni-Cu-Ni coated, 8 segments/pole, axially magnetised",rotor,0.0472
+pm_A_south,80,"sintered NdFeB N40EH, Ni-Cu-Ni coated, 8 segments/pole, axially magnetised",rotor,0.0472
+back_iron_B,1,"M-19 strip 0.36 mm, tape-wound and bonded (end-cap return yoke)",rotor,0.8454
+pm_B_north,80,"sintered NdFeB N40EH, Ni-Cu-Ni coated, 8 segments/pole, axially magnetised",rotor,0.0472
+pm_B_south,80,"sintered NdFeB N40EH, Ni-Cu-Ni coated, 8 segments/pole, axially magnetised",rotor,0.0472
+pm_r2a_north,80,"sintered NdFeB N40EH, Ni-Cu-Ni coated, 8 segments/pole, axially magnetised",rotor,0.0472
+pm_r2a_south,80,"sintered NdFeB N40EH, Ni-Cu-Ni coated, 8 segments/pole, axially magnetised",rotor,0.0472
+pm_r2b_north,80,"sintered NdFeB N40EH, Ni-Cu-Ni coated, 8 segments/pole, axially magnetised",rotor,0.0472
+pm_r2b_south,80,"sintered NdFeB N40EH, Ni-Cu-Ni coated, 8 segments/pole, axially magnetised",rotor,0.0472
+pm_r4a_north,80,"sintered NdFeB N40EH, Ni-Cu-Ni coated, 8 segments/pole, axially magnetised",rotor,0.0472
+pm_r4a_south,80,"sintered NdFeB N40EH, Ni-Cu-Ni coated, 8 segments/pole, axially magnetised",rotor,0.0472
+pm_r4b_north,80,"sintered NdFeB N40EH, Ni-Cu-Ni coated, 8 segments/pole, axially magnetised",rotor,0.0472
+pm_r4b_south,80,"sintered NdFeB N40EH, Ni-Cu-Ni coated, 8 segments/pole, axially magnetised",rotor,0.0472
+rotor_2_cores,20,"M-19 non-oriented electrical steel, 0.35 mm (29 Ga), C5 coating",rotor,0.453
+rotor_2_carrier,1,"mineral-filled cast epoxy, non-laminated, no fibres",rotor,0.1833
+rotor_2_flange,1,6061-T6 aluminium,rotor,0.0605
+rotor_4_cores,20,"M-19 non-oriented electrical steel, 0.35 mm (29 Ga), C5 coating",rotor,0.453
+rotor_4_carrier,1,"mineral-filled cast epoxy, non-laminated, no fibres",rotor,0.1833
+rotor_4_flange,1,6061-T6 aluminium,rotor,0.0605
+stator_1_drum_rail,1,"PEEK, bronze-filled",rotor,0.0688
+stator_1_thrust_pads,12,pad,rotor,0.0009
+stator_3_drum_rail,1,"PEEK, bronze-filled",rotor,0.0688
+stator_3_thrust_pads,12,pad,rotor,0.0009
+stator_5_drum_rail,1,"PEEK, bronze-filled",rotor,0.0688
+stator_5_thrust_pads,12,pad,rotor,0.0009
+stator_1_coils_A,4,"enamelled copper wire, grade 2, class H (200 C), potted coils",stator,0.1426
+stator_1_coils_B,4,"enamelled copper wire, grade 2, class H (200 C), potted coils",stator,0.1426
+stator_1_coils_C,4,"enamelled copper wire, grade 2, class H (200 C), potted coils",stator,0.1426
+stator_1_coils_U,4,"enamelled copper wire, grade 2, class H (200 C), potted coils",stator,0.1426
+stator_1_coils_V,4,"enamelled copper wire, grade 2, class H (200 C), potted coils",stator,0.1426
+stator_1_coils_W,4,"enamelled copper wire, grade 2, class H (200 C), potted coils",stator,0.1426
+stator_3_coils_A,4,"enamelled copper wire, grade 2, class H (200 C), potted coils",stator,0.1426
+stator_3_coils_B,4,"enamelled copper wire, grade 2, class H (200 C), potted coils",stator,0.1426
+stator_3_coils_C,4,"enamelled copper wire, grade 2, class H (200 C), potted coils",stator,0.1426
+stator_3_coils_U,4,"enamelled copper wire, grade 2, class H (200 C), potted coils",stator,0.1426
+stator_3_coils_V,4,"enamelled copper wire, grade 2, class H (200 C), potted coils",stator,0.1426
+stator_3_coils_W,4,"enamelled copper wire, grade 2, class H (200 C), potted coils",stator,0.1426
+stator_5_coils_A,4,"enamelled copper wire, grade 2, class H (200 C), potted coils",stator,0.1426
+stator_5_coils_B,4,"enamelled copper wire, grade 2, class H (200 C), potted coils",stator,0.1426
+stator_5_coils_C,4,"enamelled copper wire, grade 2, class H (200 C), potted coils",stator,0.1426
+stator_5_coils_U,4,"enamelled copper wire, grade 2, class H (200 C), potted coils",stator,0.1426
+stator_5_coils_V,4,"enamelled copper wire, grade 2, class H (200 C), potted coils",stator,0.1426
+stator_5_coils_W,4,"enamelled copper wire, grade 2, class H (200 C), potted coils",stator,0.1426
+drum_shell,1,6061-T6 aluminium,rotor,0.4899
+end_cap_A,1,6061-T6 aluminium,rotor,0.5286
+end_cap_B,1,6061-T6 aluminium,rotor,0.5286
+output_flange,1,6061-T6 aluminium,rotor,0.0496
+bearing_A_races,2,"6006-2Z deep-groove ball bearing, long-life polyurea grease",rotor,0.0812
+bearing_A_balls,11,bearing balls (part of 6006-2Z),rotor,0.008
+bearing_B_races,2,"6006-2Z deep-groove ball bearing, long-life polyurea grease",rotor,0.0812
+bearing_B_balls,11,bearing balls (part of 6006-2Z),rotor,0.008
+mount_flange,1,6061-T6 aluminium (heatsink fins: 6063-T5),stator,0.315
+axle_spacer_mount,1,"17-4PH stainless, condition H1150",stator,0.009
+axle_heatsink_base,1,6061-T6 aluminium (heatsink fins: 6063-T5),stator,0.196
+axle_heatsink_fins,15,6061-T6 aluminium (heatsink fins: 6063-T5),stator,1.2947
+axle_heat_pipe,1,Ø14 sintered-wick copper-water heat pipe,stator,0.0317
+axle_locknut,1,"17-4PH stainless, condition H1150",stator,0.0257
+encoder_cap,1,6061-T6 aluminium,rotor,0.0284
+encoder_magnet,1,"sintered NdFeB N40EH, Ni-Cu-Ni coated, 8 segments/pole, axially magnetised",rotor,0.0006
+encoder_sensor,1,FR4 PCB,stator,0.0027
+potting compound,1,"filled epoxy, class H, room-temperature cure (< 50 C)",stator,

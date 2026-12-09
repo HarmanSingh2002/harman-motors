@@ -1,0 +1,21 @@
+{
+ "parts": 28,
+ "clashes": [],
+ "running_clashes": [],
+ "mass_kg": {
+  "ucores": 1.463,
+  "joints": 0.228,
+  "coils": 1.242,
+  "flaps": 2.766,
+  "shaft": 0.506,
+  "spoke_hub": 0.321,
+  "drum": 0.464,
+  "end_cap": 0.606,
+  "bearing": 0.133
+ },
+ "mass_total_kg": 7.73,
+ "mass_analytic_kg": 9.56,
+ "OD_mm": 191.0,
+ "stack_mm": 97.0,
+ "length_overall_mm": 131.0
+}

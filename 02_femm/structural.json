@@ -1,0 +1,534 @@
+{
+ "a2t": {
+  "end_cap": {
+   "force_N": 2327.928126349885,
+   "t_mm": 3.6,
+   "w_max_mm": 0.04777023100515441,
+   "w_max_ss_rim_mm": 0.12414879207440921,
+   "limit_mm": 0.05,
+   "ok": true,
+   "t_required_mm": 3.5456697305054976,
+   "t_required_ss_rim_mm": 4.87483587768098,
+   "added_mass_both_caps_kg": 0.0,
+   "table": {
+    "3.6mm clamped": {
+     "w_max_mm": 0.04777023100515441,
+     "w_mean_mm": 0.033038246609882985
+    },
+    "3.6mm ss": {
+     "w_max_mm": 0.12414879207440921,
+     "w_mean_mm": 0.10212419547876316
+    },
+    "6.0mm clamped": {
+     "w_max_mm": 0.01031836990311671,
+     "w_mean_mm": 0.007136261272445519
+    },
+    "6.0mm ss": {
+     "w_max_mm": 0.026816139102208057,
+     "w_mean_mm": 0.022058826234433632
+    },
+    "8.0mm clamped": {
+     "w_max_mm": 0.004353062297777464,
+     "w_mean_mm": 0.003010610221516271
+    },
+    "8.0mm ss": {
+     "w_max_mm": 0.011313058665384323,
+     "w_mean_mm": 0.009306067304690118
+    },
+    "10.0mm clamped": {
+     "w_max_mm": 0.002228767905194399,
+     "w_mean_mm": 0.0015414324385801036
+    },
+    "10.0mm ss": {
+     "w_max_mm": 0.005792286086722551,
+     "w_mean_mm": 0.004764706500037365
+    },
+    "12.0mm clamped": {
+     "w_max_mm": 0.0012897962378895888,
+     "w_mean_mm": 0.0008920326590556899
+    },
+    "12.0mm ss": {
+     "w_max_mm": 0.003352017387776007,
+     "w_mean_mm": 0.002757353279304204
+    }
+   }
+  },
+  "discs": {
+   "stator_1": {
+    "k_magnetic_N_per_mm": 2240.170723876293,
+    "k_mount_N_per_mm": 239535.9478209324,
+    "stability_margin": 106.92754140025986,
+    "net_pull_N": -1249.6716001404823,
+    "deflection_net_mm": 0.009533474522413892,
+    "stable": true
+   },
+   "rotor_2": {
+    "k_magnetic_N_per_mm": 1276.881202415924,
+    "k_mount_N_per_mm": 233323.56216492047,
+    "stability_margin": 182.72926386844796,
+    "net_pull_N": 3.5869616792581267e-06,
+    "deflection_net_mm": 4.898569826934046e-11,
+    "stable": true
+   }
+  },
+  "housing": {
+   "k_magnetic_N_per_mm": 3901.1180580213236,
+   "force_at_full_play_N": 390.1118058021324,
+   "bearing_axial_play_mm": 0.1,
+   "required_preload_N": 117.0335417406397,
+   "note": "end caps + rotor discs move together; without preload the housing snaps to one side of the bearing play"
+  },
+  "tip_balls": {
+   "end_stop": "flat PEEK thrust pads",
+   "ball_axial_load_N": 0.0,
+   "stop_force_N": 1249.6716001404823,
+   "pads_per_face": 6,
+   "pad_area_mm2": 40.0,
+   "pad_pressure_MPa": 5.206965000585343,
+   "peek_limit_MPa": 120.0,
+   "ok": true,
+   "pad_clearance_mm": 0.15,
+   "ball_float_mm": 0.3,
+   "max_disc_deflection_mm": 0.009533474522413892,
+   "pads_touch_in_operation": false,
+   "note": "fault-only stop: the discs run clear of the pads (deflection < clearance); PEEK is not rated for continuous rubbing at rim speed"
+  },
+  "bearings": {
+   "load_case": "generic 300 N radial + magnetic axial 390 N (unpreloaded play), 1500 rpm",
+   "options": {
+    "61906": {
+     "L10_h": 9935.72691541617,
+     "L10_h_preloaded": 66713.50236797311
+    }
+   }
+  },
+  "overspeed": {
+   "rpm": 6000.0,
+   "rotor_disc_hoop_MPa": 12.291198693415364,
+   "g10_allow_MPa": 60.0,
+   "magnet_bond_shear_MPa": 0.37721628020963527,
+   "adhesive_allow_MPa": 5.0,
+   "drum_hoop_MPa": 11.751737960377099,
+   "alu_allow_MPa": 120.0
+  },
+  "thermal_gap_drift_mm": {
+   "T_drum": 60.423276810862504,
+   "T_axle": 77.16181089295131,
+   "gaps": {
+    "gap1": 0.0011239124456864538,
+    "gap2": -0.00026259636581459165,
+    "gap3": -0.00026259636581459165,
+    "gap4": 0.0011239124456864538
+   },
+   "max_abs": 0.0011239124456864538
+  }
+ },
+ "h3": {
+  "end_cap": {
+   "force_N": 2299.70600039874,
+   "t_mm": 3.6,
+   "w_max_mm": 0.04719109906521749,
+   "w_max_ss_rim_mm": 0.12264370137509337,
+   "limit_mm": 0.05,
+   "ok": true,
+   "t_required_mm": 3.5312830513618683,
+   "t_required_ss_rim_mm": 4.855056060443595,
+   "added_mass_both_caps_kg": 0.0,
+   "table": {
+    "3.6mm clamped": {
+     "w_max_mm": 0.04719109906521749,
+     "w_mean_mm": 0.03263771466651938
+    },
+    "3.6mm ss": {
+     "w_max_mm": 0.12264370137509337,
+     "w_mean_mm": 0.10088611516303883
+    },
+    "6.0mm clamped": {
+     "w_max_mm": 0.01019327740734319,
+     "w_mean_mm": 0.007049746373367533
+    },
+    "6.0mm ss": {
+     "w_max_mm": 0.026491039496900525,
+     "w_mean_mm": 0.021791400880171067
+    },
+    "8.0mm clamped": {
+     "w_max_mm": 0.004300288906273915,
+     "w_mean_mm": 0.0029741117505956145
+    },
+    "8.0mm ss": {
+     "w_max_mm": 0.011175907280986967,
+     "w_mean_mm": 0.009193247240242916
+    },
+    "10.0mm clamped": {
+     "w_max_mm": 0.002201747926952597,
+     "w_mean_mm": 0.0015227452207887957
+    },
+    "10.0mm ss": {
+     "w_max_mm": 0.005722064578266709,
+     "w_mean_mm": 0.004706942626599345
+    },
+    "12.0mm clamped": {
+     "w_max_mm": 0.0012741596759178987,
+     "w_mean_mm": 0.0008812182966709416
+    },
+    "12.0mm ss": {
+     "w_max_mm": 0.0033113799371125656,
+     "w_mean_mm": 0.0027239251100213834
+    }
+   }
+  },
+  "discs": {
+   "stator_1": {
+    "k_magnetic_N_per_mm": 2461.0971037449435,
+    "k_mount_N_per_mm": 239535.9478209324,
+    "stability_margin": 97.32893003548745,
+    "net_pull_N": -264.16126149932063,
+    "deflection_net_mm": 0.0020152291658299534,
+    "stable": true
+   },
+   "rotor_2": {
+    "k_magnetic_N_per_mm": 1724.236085347069,
+    "k_mount_N_per_mm": 233323.56216492047,
+    "stability_margin": 135.3199623576809,
+    "net_pull_N": -51.46776806247085,
+    "deflection_net_mm": 0.0007028746840211682,
+    "stable": true
+   },
+   "stator_3": {
+    "k_magnetic_N_per_mm": 1995.0756526587122,
+    "k_mount_N_per_mm": 239535.9478209324,
+    "stability_margin": 120.06359132382667,
+    "net_pull_N": 3.448223970477177,
+    "deflection_net_mm": 2.6305755341183673e-05,
+    "stable": true
+   }
+  },
+  "housing": {
+   "k_magnetic_N_per_mm": 6075.719589996957,
+   "force_at_full_play_N": 607.5719589996958,
+   "bearing_axial_play_mm": 0.1,
+   "required_preload_N": 182.2715876999087,
+   "note": "end caps + rotor discs move together; without preload the housing snaps to one side of the bearing play"
+  },
+  "tip_balls": {
+   "end_stop": "flat PEEK thrust pads",
+   "ball_axial_load_N": 0.0,
+   "stop_force_N": 264.16126149932063,
+   "pads_per_face": 6,
+   "pad_area_mm2": 40.0,
+   "pad_pressure_MPa": 1.100671922913836,
+   "peek_limit_MPa": 120.0,
+   "ok": true,
+   "pad_clearance_mm": 0.15,
+   "ball_float_mm": 0.3,
+   "max_disc_deflection_mm": 0.0020152291658299534,
+   "pads_touch_in_operation": false,
+   "note": "fault-only stop: the discs run clear of the pads (deflection < clearance); PEEK is not rated for continuous rubbing at rim speed"
+  },
+  "bearings": {
+   "load_case": "generic 300 N radial + magnetic axial 608 N (unpreloaded play), 1500 rpm",
+   "options": {
+    "61906": {
+     "L10_h": 4357.846479632931,
+     "L10_h_preloaded": 35328.77428653968
+    }
+   }
+  },
+  "overspeed": {
+   "rpm": 6000.0,
+   "rotor_disc_hoop_MPa": 12.291198693415364,
+   "g10_allow_MPa": 60.0,
+   "magnet_bond_shear_MPa": 0.26944020014973946,
+   "adhesive_allow_MPa": 5.0,
+   "drum_hoop_MPa": 11.751737960377099,
+   "alu_allow_MPa": 120.0
+  },
+  "thermal_gap_drift_mm": {
+   "T_drum": 70.5177862504014,
+   "T_axle": 96.16328251154695,
+   "gaps": {
+    "gap1": 0.00595907234432741,
+    "gap2": -0.00323530460611756,
+    "gap3": 0.0013618838691049281,
+    "gap4": 0.0013618838691049281,
+    "gap5": -0.00323530460611756,
+    "gap6": 0.00595907234432741
+   },
+   "max_abs": 0.00595907234432741
+  }
+ },
+ "ev1": {
+  "end_cap": {
+   "force_N": 4157.81765999207,
+   "t_mm": 5.6,
+   "w_max_mm": 0.034690021084716346,
+   "w_max_ss_rim_mm": 0.0893683946621586,
+   "limit_mm": 0.05,
+   "ok": true,
+   "t_required_mm": 4.957539845810356,
+   "t_required_ss_rim_mm": 6.7960934881659565,
+   "added_mass_both_caps_kg": 0.0,
+   "table": {
+    "5.6mm clamped": {
+     "w_max_mm": 0.034690021084716346,
+     "w_mean_mm": 0.023063338601143152
+    },
+    "5.6mm ss": {
+     "w_max_mm": 0.0893683946621586,
+     "w_mean_mm": 0.07086616341563591
+    },
+    "6.0mm clamped": {
+     "w_max_mm": 0.028204271951033408,
+     "w_mean_mm": 0.01875134847618326
+    },
+    "6.0mm ss": {
+     "w_max_mm": 0.07265981471633472,
+     "w_mean_mm": 0.0576168154767484
+    },
+    "8.0mm clamped": {
+     "w_max_mm": 0.011898677247994167,
+     "w_mean_mm": 0.007910725150128464
+    },
+    "8.0mm ss": {
+     "w_max_mm": 0.030653359478431404,
+     "w_mean_mm": 0.02430709413710485
+    },
+    "10.0mm clamped": {
+     "w_max_mm": 0.00609212275076568,
+     "w_mean_mm": 0.004050291276548252
+    },
+    "10.0mm ss": {
+     "w_max_mm": 0.015694520043484653,
+     "w_mean_mm": 0.012445232187011048
+    },
+    "12.0mm clamped": {
+     "w_max_mm": 0.003525533993879176,
+     "w_mean_mm": 0.0023439185595229076
+    },
+    "12.0mm ss": {
+     "w_max_mm": 0.00908247683954184,
+     "w_mean_mm": 0.00720210193459355
+    }
+   }
+  },
+  "discs": {
+   "stator_1": {
+    "k_magnetic_N_per_mm": 4282.347840358274,
+    "k_mount_N_per_mm": 108777.03288927744,
+    "stability_margin": 25.40126046374057,
+    "net_pull_N": -2408.9245191860964,
+    "deflection_net_mm": 0.03617587737646152,
+    "stable": true
+   },
+   "rotor_2": {
+    "k_magnetic_N_per_mm": 2213.06008923147,
+    "k_mount_N_per_mm": 224703.13564540868,
+    "stability_margin": 101.53503591646324,
+    "net_pull_N": -0.025903342503122602,
+    "deflection_net_mm": 4.0357933994449875e-07,
+    "stable": true
+   }
+  },
+  "housing": {
+   "k_magnetic_N_per_mm": 7862.082227275221,
+   "force_at_full_play_N": 786.2082227275222,
+   "bearing_axial_play_mm": 0.1,
+   "required_preload_N": 235.86246681825665,
+   "note": "end caps + rotor discs move together; without preload the housing snaps to one side of the bearing play"
+  },
+  "tip_balls": {
+   "end_stop": "flat PEEK thrust pads",
+   "ball_axial_load_N": 0.0,
+   "stop_force_N": 2408.9245191860964,
+   "pads_per_face": 6,
+   "pad_area_mm2": 40.0,
+   "pad_pressure_MPa": 10.037185496608735,
+   "peek_limit_MPa": 120.0,
+   "ok": true,
+   "pad_clearance_mm": 0.15,
+   "ball_float_mm": 0.3,
+   "max_disc_deflection_mm": 0.03617587737646152,
+   "pads_touch_in_operation": false,
+   "note": "fault-only stop: the discs run clear of the pads (deflection < clearance); PEEK is not rated for continuous rubbing at rim speed"
+  },
+  "bearings": {
+   "load_case": "light EV 450 kg / 4 wheels, R_tyre 0.25 m, 600 rpm mean",
+   "span_mm": 80.99999999999999,
+   "options": {
+    "61906": {
+     "L10_h": 3087.4834442035303,
+     "static_ok": true
+    },
+    "6010": {
+     "L10_h": 96098.57473388143,
+     "static_ok": true
+    }
+   },
+   "target_h": 8000
+  },
+  "axle": {
+   "40/24 304": {
+    "moment_Nm": 245.50138125000004,
+    "stress_MPa": 44.89057716202374,
+    "yield_MPa": 215.0,
+    "SF": 4.789423829949873
+   },
+   "40/24 17-4PH H1150": {
+    "moment_Nm": 245.50138125000004,
+    "stress_MPa": 44.89057716202374,
+    "yield_MPa": 725.0,
+    "SF": 16.150382682389104
+   }
+  },
+  "overspeed": {
+   "rpm": 1600.0,
+   "rotor_disc_hoop_MPa": 1.6702042545946663,
+   "g10_allow_MPa": 60.0,
+   "magnet_bond_shear_MPa": 0.03147745830320766,
+   "adhesive_allow_MPa": 5.0,
+   "drum_hoop_MPa": 1.5717589774923955,
+   "alu_allow_MPa": 120.0
+  },
+  "thermal_gap_drift_mm": {
+   "T_drum": 60.11161144759132,
+   "T_axle": 46.70387048253044,
+   "gaps": {
+    "gap1": -0.014878090166657754,
+    "gap2": 0.003397359171913976,
+    "gap3": 0.003397359171913976,
+    "gap4": -0.014878090166657759
+   },
+   "max_abs": 0.014878090166657759
+  }
+ },
+ "a2s": {
+  "end_cap": {
+   "force_N": 2244.584140167615,
+   "t_mm": 3.6,
+   "w_max_mm": 0.040335787834399214,
+   "w_max_ss_rim_mm": 0.10263520339060082,
+   "limit_mm": 0.05,
+   "ok": true,
+   "t_required_mm": 3.351269448174865,
+   "t_required_ss_rim_mm": 4.575212622928381,
+   "added_mass_both_caps_kg": 0.0,
+   "table": {
+    "3.6mm clamped": {
+     "w_max_mm": 0.040335787834399214,
+     "w_mean_mm": 0.028482372724072735
+    },
+    "3.6mm ss": {
+     "w_max_mm": 0.10263520339060082,
+     "w_mean_mm": 0.08512095169264769
+    },
+    "6.0mm clamped": {
+     "w_max_mm": 0.008712530189268701,
+     "w_mean_mm": 0.00615219252073279
+    },
+    "6.0mm ss": {
+     "w_max_mm": 0.022169204057275294,
+     "w_mean_mm": 0.018386125671843462
+    },
+    "8.0mm clamped": {
+     "w_max_mm": 0.00367559866899597,
+     "w_mean_mm": 0.0025954562166083644
+    },
+    "8.0mm ss": {
+     "w_max_mm": 0.009352632939927065,
+     "w_mean_mm": 0.0077566467489514675
+    },
+    "10.0mm clamped": {
+     "w_max_mm": 0.0018819065203693733,
+     "w_mean_mm": 0.0013288735840088905
+    },
+    "10.0mm ss": {
+     "w_max_mm": 0.0047885480769575516,
+     "w_mean_mm": 0.003971403145510272
+    },
+    "12.0mm clamped": {
+     "w_max_mm": 0.0010890662736585876,
+     "w_mean_mm": 0.0007690240650915988
+    },
+    "12.0mm ss": {
+     "w_max_mm": 0.0027711505071594117,
+     "w_mean_mm": 0.002298265708980433
+    }
+   }
+  },
+  "discs": {
+   "stator_1": {
+    "k_magnetic_N_per_mm": 2003.3001401601418,
+    "k_mount_N_per_mm": 239535.9478209324,
+    "stability_margin": 119.57067391897857,
+    "net_pull_N": -1359.7236064516367,
+    "deflection_net_mm": 0.01037303749094897,
+    "stable": true
+   },
+   "rotor_2": {
+    "k_magnetic_N_per_mm": 846.9465210931993,
+    "k_mount_N_per_mm": 29165.44527061506,
+    "stability_margin": 34.43599394324172,
+    "net_pull_N": 1.7847169264753232e-06,
+    "deflection_net_mm": 1.9498531107717138e-10,
+    "stable": true
+   }
+  },
+  "housing": {
+   "k_magnetic_N_per_mm": 3529.144745203307,
+   "force_at_full_play_N": 352.9144745203307,
+   "bearing_axial_play_mm": 0.1,
+   "required_preload_N": 105.87434235609922,
+   "note": "end caps + rotor discs move together; without preload the housing snaps to one side of the bearing play"
+  },
+  "tip_balls": {
+   "end_stop": "flat PEEK thrust pads",
+   "ball_axial_load_N": 0.0,
+   "stop_force_N": 1359.7236064516367,
+   "pads_per_face": 6,
+   "pad_area_mm2": 40.0,
+   "pad_pressure_MPa": 5.6655150268818195,
+   "peek_limit_MPa": 120.0,
+   "ok": true,
+   "pad_clearance_mm": 0.15,
+   "ball_float_mm": 0.3,
+   "max_disc_deflection_mm": 0.01037303749094897,
+   "pads_touch_in_operation": false,
+   "tip_balls_fitted": false,
+   "note": "fault-only stop: the discs run clear of the pads (deflection < clearance); PEEK is not rated for continuous rubbing at rim speed"
+  },
+  "bearings": {
+   "load_case": "generic 300 N radial + magnetic axial 353 N (unpreloaded play), 1500 rpm",
+   "options": {
+    "6006": {
+     "L10_h": 58629.99309039954,
+     "L10_h_preloaded": 407990.74209031736
+    },
+    "61906": {
+     "L10_h": 11876.794521575968,
+     "L10_h_preloaded": 76143.02513796242
+    }
+   },
+   "fitted": "6006"
+  },
+  "overspeed": {
+   "rpm": 6000.0,
+   "rotor_disc_hoop_MPa": 12.291198693415364,
+   "g10_allow_MPa": 60.0,
+   "magnet_bond_shear_MPa": 0.37721628020963527,
+   "adhesive_allow_MPa": 5.0,
+   "drum_hoop_MPa": 11.751737960377099,
+   "alu_allow_MPa": 120.0
+  },
+  "thermal_gap_drift_mm": {
+   "T_drum": 60.42965124332294,
+   "T_axle": 82.3802235656404,
+   "gaps": {
+    "gap1": 0.0031013182729621603,
+    "gap2": -0.00042439092156324316,
+    "gap3": -0.00042439092156324316,
+    "gap4": 0.0031013182729621603
+   },
+   "max_abs": 0.0031013182729621603
+  }
+ }
+}

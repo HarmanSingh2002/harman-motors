@@ -1,0 +1,68 @@
+{
+ "script": "stator",
+ "layers": [
+  "plate_A",
+  "inner_rotor",
+  "stator",
+  "rotor_cage",
+  "end_disc",
+  "plate_B",
+  "housing"
+ ],
+ "explode_center": "stator",
+ "section_angle_deg": 10.0,
+ "radial_sections": [
+  [
+   "radial_section",
+   33.5
+  ],
+  [
+   "radial_section_endturns",
+   70.0
+  ]
+ ],
+ "parts": [
+  {
+   "name": "stator_teeth",
+   "stl": "stl/stator_teeth.stl",
+   "color": [
+    0.42,
+    0.45,
+    0.5
+   ],
+   "metallic": true,
+   "side": "stator",
+   "layer": "stator",
+   "volume_mm3": 314248.2,
+   "mass_kg": 2.404
+  },
+  {
+   "name": "stator_foot_A",
+   "stl": "stl/stator_foot_A.stl",
+   "color": [
+    0.8,
+    0.74,
+    0.55
+   ],
+   "metallic": false,
+   "side": "stator",
+   "layer": "stator",
+   "volume_mm3": 36281.8,
+   "mass_kg": 0.0689
+  },
+  {
+   "name": "stator_foot_B",
+   "stl": "stl/stator_foot_B.stl",
+   "color": [
+    0.8,
+    0.74,
+    0.55
+   ],
+   "metallic": false,
+   "side": "stator",
+   "layer": "stator",
+   "volume_mm3": 36281.8,
+   "mass_kg": 0.0689
+  }
+ ]
+}

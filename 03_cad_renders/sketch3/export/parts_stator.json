@@ -1,0 +1,93 @@
+{
+ "script": "stator",
+ "layers": [
+  "cap_A",
+  "rotor",
+  "stator",
+  "cap_B"
+ ],
+ "explode_center": "stator",
+ "section_angle_deg": 5.0,
+ "radial_sections": [
+  [
+   "radial_section",
+   73.6
+  ],
+  [
+   "radial_section_magnets",
+   94.89999999999999
+  ]
+ ],
+ "parts": [
+  {
+   "name": "ucores_ring1",
+   "stl": "stl/ucores_ring1.stl",
+   "color": [
+    0.42,
+    0.45,
+    0.5
+   ],
+   "metallic": true,
+   "side": "stator",
+   "layer": "stator",
+   "volume_mm3": 170822.2,
+   "mass_kg": 1.3068
+  },
+  {
+   "name": "ucores_ring2",
+   "stl": "stl/ucores_ring2.stl",
+   "color": [
+    0.42,
+    0.45,
+    0.5
+   ],
+   "metallic": true,
+   "side": "stator",
+   "layer": "stator",
+   "volume_mm3": 170822.2,
+   "mass_kg": 1.3068
+  },
+  {
+   "name": "ucores_ring3",
+   "stl": "stl/ucores_ring3.stl",
+   "color": [
+    0.42,
+    0.45,
+    0.5
+   ],
+   "metallic": true,
+   "side": "stator",
+   "layer": "stator",
+   "volume_mm3": 170822.2,
+   "mass_kg": 1.3068
+  },
+  {
+   "name": "stator_carrier",
+   "stl": "stl/stator_carrier.stl",
+   "color": [
+    0.8,
+    0.74,
+    0.55
+   ],
+   "metallic": false,
+   "side": "stator",
+   "layer": "stator",
+   "volume_mm3": 707863.7,
+   "mass_kg": 1.3449
+  },
+  {
+   "name": "shaft",
+   "stl": "stl/shaft.stl",
+   "color": [
+    0.7,
+    0.72,
+    0.75
+   ],
+   "metallic": false,
+   "side": "stator",
+   "layer": "stator",
+   "volume_mm3": 107913.7,
+   "mass_kg": 0.8525
+  }
+ ]
+}

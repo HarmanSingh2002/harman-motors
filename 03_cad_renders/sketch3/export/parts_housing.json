@@ -1,0 +1,107 @@
+{
+ "script": "housing",
+ "layers": [
+  "cap_A",
+  "rotor",
+  "stator",
+  "cap_B"
+ ],
+ "explode_center": "stator",
+ "section_angle_deg": 5.0,
+ "radial_sections": [
+  [
+   "radial_section",
+   73.6
+  ],
+  [
+   "radial_section_magnets",
+   94.89999999999999
+  ]
+ ],
+ "parts": [
+  {
+   "name": "end_cap_A",
+   "stl": "stl/end_cap_A.stl",
+   "color": [
+    0.62,
+    0.66,
+    0.72
+   ],
+   "metallic": true,
+   "side": "rotor",
+   "layer": "cap_A",
+   "volume_mm3": 86850.5,
+   "mass_kg": 0.2345
+  },
+  {
+   "name": "bearing_A_races",
+   "stl": "stl/bearing_A_races.stl",
+   "color": [
+    0.55,
+    0.57,
+    0.6
+   ],
+   "metallic": true,
+   "side": "rotor",
+   "layer": "cap_A",
+   "volume_mm3": 8678.6,
+   "mass_kg": 0.0664
+  },
+  {
+   "name": "bearing_A_balls",
+   "stl": "stl/bearing_A_balls.stl",
+   "color": [
+    0.95,
+    0.95,
+    0.92
+   ],
+   "metallic": false,
+   "side": "rotor",
+   "layer": "cap_A",
+   "volume_mm3": 392.7,
+   "mass_kg": 0.0013
+  },
+  {
+   "name": "end_cap_B",
+   "stl": "stl/end_cap_B.stl",
+   "color": [
+    0.62,
+    0.66,
+    0.72
+   ],
+   "metallic": true,
+   "side": "rotor",
+   "layer": "cap_B",
+   "volume_mm3": 86850.5,
+   "mass_kg": 0.2345
+  },
+  {
+   "name": "bearing_B_races",
+   "stl": "stl/bearing_B_races.stl",
+   "color": [
+    0.55,
+    0.57,
+    0.6
+   ],
+   "metallic": true,
+   "side": "rotor",
+   "layer": "cap_B",
+   "volume_mm3": 8678.6,
+   "mass_kg": 0.0664
+  },
+  {
+   "name": "bearing_B_balls",
+   "stl": "stl/bearing_B_balls.stl",
+   "color": [
+    0.95,
+    0.95,
+    0.92
+   ],
+   "metallic": false,
+   "side": "rotor",
+   "layer": "cap_B",
+   "volume_mm3": 392.7,
+   "mass_kg": 0.0013
+  }
+ ]
+}

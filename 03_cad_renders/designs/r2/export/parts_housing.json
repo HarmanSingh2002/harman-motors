@@ -1,0 +1,222 @@
+{
+ "script": "housing",
+ "layers": [
+  "plate_A",
+  "inner_rotor",
+  "stator",
+  "rotor_cage",
+  "end_disc",
+  "plate_B",
+  "housing"
+ ],
+ "explode_center": "stator",
+ "section_angle_deg": 10.0,
+ "radial_sections": [
+  [
+   "radial_section",
+   33.5
+  ],
+  [
+   "radial_section_endturns",
+   70.0
+  ]
+ ],
+ "parts": [
+  {
+   "name": "end_plate_A",
+   "stl": "stl/end_plate_A.stl",
+   "color": [
+    0.45,
+    0.5,
+    0.58
+   ],
+   "metallic": true,
+   "side": "stator",
+   "layer": "plate_A",
+   "volume_mm3": 76010.8,
+   "mass_kg": 0.2052
+  },
+  {
+   "name": "end_plate_B",
+   "stl": "stl/end_plate_B.stl",
+   "color": [
+    0.45,
+    0.5,
+    0.58
+   ],
+   "metallic": true,
+   "side": "stator",
+   "layer": "plate_B",
+   "volume_mm3": 76010.8,
+   "mass_kg": 0.2052
+  },
+  {
+   "name": "housing_shell",
+   "stl": "stl/housing_shell.stl",
+   "color": [
+    0.45,
+    0.5,
+    0.58
+   ],
+   "metallic": true,
+   "side": "stator",
+   "layer": "housing",
+   "volume_mm3": 77436.3,
+   "mass_kg": 0.2091
+  },
+  {
+   "name": "shaft",
+   "stl": "stl/shaft.stl",
+   "color": [
+    0.7,
+    0.72,
+    0.75
+   ],
+   "metallic": false,
+   "side": "rotor",
+   "layer": "inner_rotor",
+   "volume_mm3": 48380.5,
+   "mass_kg": 0.3822
+  },
+  {
+   "name": "ipt_tx_ferrite",
+   "stl": "stl/ipt_tx_ferrite.stl",
+   "color": [
+    0.16,
+    0.16,
+    0.18
+   ],
+   "metallic": false,
+   "side": "stator",
+   "layer": "plate_B",
+   "volume_mm3": 11435.4,
+   "mass_kg": 0.0549
+  },
+  {
+   "name": "bearing_A_races",
+   "stl": "stl/bearing_A_races.stl",
+   "color": [
+    0.55,
+    0.57,
+    0.6
+   ],
+   "metallic": true,
+   "side": "rotor",
+   "layer": "plate_A",
+   "volume_mm3": 3223.3,
+   "mass_kg": 0.0247
+  },
+  {
+   "name": "bearing_A_balls",
+   "stl": "stl/bearing_A_balls.stl",
+   "color": [
+    0.95,
+    0.95,
+    0.92
+   ],
+   "metallic": false,
+   "side": "rotor",
+   "layer": "plate_A",
+   "volume_mm3": 75.8,
+   "mass_kg": 0.0002
+  },
+  {
+   "name": "bearing_B_races",
+   "stl": "stl/bearing_B_races.stl",
+   "color": [
+    0.55,
+    0.57,
+    0.6
+   ],
+   "metallic": true,
+   "side": "rotor",
+   "layer": "plate_B",
+   "volume_mm3": 3223.3,
+   "mass_kg": 0.0247
+  },
+  {
+   "name": "bearing_B_balls",
+   "stl": "stl/bearing_B_balls.stl",
+   "color": [
+    0.95,
+    0.95,
+    0.92
+   ],
+   "metallic": false,
+   "side": "rotor",
+   "layer": "plate_B",
+   "volume_mm3": 75.8,
+   "mass_kg": 0.0002
+  },
+  {
+   "name": "rail_balls_inner_A",
+   "stl": "stl/rail_balls_inner_A.stl",
+   "color": [
+    0.95,
+    0.95,
+    0.92
+   ],
+   "metallic": false,
+   "side": "rotor",
+   "layer": "stator",
+   "volume_mm3": 254.5,
+   "mass_kg": 0.0008
+  },
+  {
+   "name": "rail_balls_outer_A",
+   "stl": "stl/rail_balls_outer_A.stl",
+   "color": [
+    0.95,
+    0.95,
+    0.92
+   ],
+   "metallic": false,
+   "side": "rotor",
+   "layer": "stator",
+   "volume_mm3": 424.1,
+   "mass_kg": 0.0014
+  },
+  {
+   "name": "rail_balls_inner_B",
+   "stl": "stl/rail_balls_inner_B.stl",
+   "color": [
+    0.95,
+    0.95,
+    0.92
+   ],
+   "metallic": false,
+   "side": "rotor",
+   "layer": "stator",
+   "volume_mm3": 254.5,
+   "mass_kg": 0.0008
+  },
+  {
+   "name": "rail_balls_outer_B",
+   "stl": "stl/rail_balls_outer_B.stl",
+   "color": [
+    0.95,
+    0.95,
+    0.92
+   ],
+   "metallic": false,
+   "side": "rotor",
+   "layer": "stator",
+   "volume_mm3": 424.1,
+   "mass_kg": 0.0014
+  },
+  {
+   "name": "rectifier_pcb",
+   "stl": "stl/rectifier_pcb.stl",
+   "color": [
+    0.1,
+    0.4,
+    0.22
+   ],
+   "metallic": false,
+   "side": "rotor",
+   "layer": "end_disc",
+   "volume_mm3": 6755.7,
+   "mass_kg": 0.0128
+  }
+ ]
+}

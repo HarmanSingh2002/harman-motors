@@ -1,0 +1,397 @@
+{
+ "script": "housing",
+ "layers": [
+  "mount",
+  "cap_A",
+  "end_A",
+  "stator_1",
+  "rotor_2",
+  "stator_3",
+  "end_B",
+  "cap_B",
+  "shell"
+ ],
+ "explode_center": "rotor_2",
+ "shell_explode": true,
+ "section_angle_deg": 6.0,
+ "parts": [
+  {
+   "name": "drum_shell",
+   "stl": "stl/drum_shell.stl",
+   "color": [
+    0.62,
+    0.66,
+    0.72
+   ],
+   "metallic": true,
+   "side": "rotor",
+   "layer": "shell",
+   "volume_mm3": 215690.8,
+   "z_range": [
+    -0.101,
+    80.401
+   ],
+   "r_max": 144.101
+  },
+  {
+   "name": "end_cap_A",
+   "stl": "stl/end_cap_A.stl",
+   "color": [
+    0.62,
+    0.66,
+    0.72
+   ],
+   "metallic": true,
+   "side": "rotor",
+   "layer": "cap_A",
+   "volume_mm3": 478917.7,
+   "z_range": [
+    -9.879,
+    8.249
+   ],
+   "r_max": 144.101
+  },
+  {
+   "name": "end_cap_B",
+   "stl": "stl/end_cap_B.stl",
+   "color": [
+    0.62,
+    0.66,
+    0.72
+   ],
+   "metallic": true,
+   "side": "rotor",
+   "layer": "cap_B",
+   "volume_mm3": 478917.7,
+   "z_range": [
+    72.051,
+    90.179
+   ],
+   "r_max": 144.101
+  },
+  {
+   "name": "output_flange",
+   "stl": "stl/output_flange.stl",
+   "color": [
+    0.62,
+    0.66,
+    0.72
+   ],
+   "metallic": true,
+   "side": "rotor",
+   "layer": "cap_B",
+   "volume_mm3": 29258.0,
+   "z_range": [
+    85.857,
+    90.943
+   ],
+   "r_max": 62.043
+  },
+  {
+   "name": "bearing_A_races",
+   "stl": "stl/bearing_A_races.stl",
+   "color": [
+    0.55,
+    0.57,
+    0.6
+   ],
+   "metallic": true,
+   "side": "rotor",
+   "layer": "cap_A",
+   "volume_mm3": 22870.8,
+   "z_range": [
+    -8.378,
+    7.678
+   ],
+   "r_max": 40.028
+  },
+  {
+   "name": "bearing_A_balls",
+   "stl": "stl/bearing_A_balls.stl",
+   "color": [
+    0.95,
+    0.95,
+    0.92
+   ],
+   "metallic": false,
+   "side": "rotor",
+   "layer": "cap_A",
+   "volume_mm3": 2413.5,
+   "z_range": [
+    -0.36,
+    4.01
+   ],
+   "r_max": 36.86
+  },
+  {
+   "name": "bearing_A_sleeve",
+   "stl": "stl/bearing_A_sleeve.stl",
+   "color": [
+    0.75,
+    0.77,
+    0.8
+   ],
+   "metallic": true,
+   "side": "stator",
+   "layer": "cap_A",
+   "volume_mm3": 11309.7,
+   "z_range": [
+    -8.367,
+    7.667
+   ],
+   "r_max": 25.017
+  },
+  {
+   "name": "bearing_B_races",
+   "stl": "stl/bearing_B_races.stl",
+   "color": [
+    0.55,
+    0.57,
+    0.6
+   ],
+   "metallic": true,
+   "side": "rotor",
+   "layer": "cap_B",
+   "volume_mm3": 22870.8,
+   "z_range": [
+    72.622,
+    88.678
+   ],
+   "r_max": 40.028
+  },
+  {
+   "name": "bearing_B_balls",
+   "stl": "stl/bearing_B_balls.stl",
+   "color": [
+    0.95,
+    0.95,
+    0.92
+   ],
+   "metallic": false,
+   "side": "rotor",
+   "layer": "cap_B",
+   "volume_mm3": 2413.5,
+   "z_range": [
+    80.64,
+    85.01
+   ],
+   "r_max": 36.86
+  },
+  {
+   "name": "bearing_B_sleeve",
+   "stl": "stl/bearing_B_sleeve.stl",
+   "color": [
+    0.75,
+    0.77,
+    0.8
+   ],
+   "metallic": true,
+   "side": "stator",
+   "layer": "cap_B",
+   "volume_mm3": 11309.7,
+   "z_range": [
+    72.633,
+    88.667
+   ],
+   "r_max": 25.017
+  },
+  {
+   "name": "stator_1_tip_balls",
+   "stl": "stl/stator_1_tip_balls.stl",
+   "color": [
+    0.95,
+    0.95,
+    0.92
+   ],
+   "metallic": false,
+   "side": "rotor",
+   "layer": "stator_1",
+   "volume_mm3": 737.2,
+   "z_range": [
+    20.646,
+    22.654
+   ],
+   "r_max": 140.304
+  },
+  {
+   "name": "stator_3_tip_balls",
+   "stl": "stl/stator_3_tip_balls.stl",
+   "color": [
+    0.95,
+    0.95,
+    0.92
+   ],
+   "metallic": false,
+   "side": "rotor",
+   "layer": "stator_3",
+   "volume_mm3": 737.2,
+   "z_range": [
+    59.646,
+    61.654
+   ],
+   "r_max": 140.304
+  },
+  {
+   "name": "rotor_2_tip_balls",
+   "stl": "stl/rotor_2_tip_balls.stl",
+   "color": [
+    0.95,
+    0.95,
+    0.92
+   ],
+   "metallic": false,
+   "side": "rotor",
+   "layer": "rotor_2",
+   "volume_mm3": 402.1,
+   "z_range": [
+    40.146,
+    42.154
+   ],
+   "r_max": 29.204
+  },
+  {
+   "name": "mount_flange",
+   "stl": "stl/mount_flange.stl",
+   "color": [
+    0.45,
+    0.5,
+    0.58
+   ],
+   "metallic": true,
+   "side": "stator",
+   "layer": "mount",
+   "volume_mm3": 215086.0,
+   "z_range": [
+    -33.617,
+    -15.509
+   ],
+   "r_max": 130.091
+  },
+  {
+   "name": "axle_spacer_mount",
+   "stl": "stl/axle_spacer_mount.stl",
+   "color": [
+    0.75,
+    0.77,
+    0.8
+   ],
+   "metallic": true,
+   "side": "stator",
+   "layer": "mount",
+   "volume_mm3": 8114.1,
+   "z_range": [
+    -15.619,
+    -8.331
+   ],
+   "r_max": 27.519
+  },
+  {
+   "name": "axle_locknut",
+   "stl": "stl/axle_locknut.stl",
+   "color": [
+    0.75,
+    0.77,
+    0.8
+   ],
+   "metallic": true,
+   "side": "stator",
+   "layer": "cap_B",
+   "volume_mm3": 9424.8,
+   "z_range": [
+    88.629,
+    94.671
+   ],
+   "r_max": 30.021
+  },
+  {
+   "name": "rectifier_pcb",
+   "stl": "stl/rectifier_pcb.stl",
+   "color": [
+    0.1,
+    0.4,
+    0.22
+   ],
+   "metallic": false,
+   "side": "rotor",
+   "layer": "cap_A",
+   "volume_mm3": 16467.0,
+   "z_range": [
+    -7.27,
+    -5.53
+   ],
+   "r_max": 100.07
+  },
+  {
+   "name": "rotor_driver_pcb",
+   "stl": "stl/rotor_driver_pcb.stl",
+   "color": [
+    0.1,
+    0.4,
+    0.22
+   ],
+   "metallic": false,
+   "side": "rotor",
+   "layer": "cap_A",
+   "volume_mm3": 16467.0,
+   "z_range": [
+    -9.07,
+    -7.33
+   ],
+   "r_max": 100.07
+  },
+  {
+   "name": "optical_cap",
+   "stl": "stl/optical_cap.stl",
+   "color": [
+    0.62,
+    0.66,
+    0.72
+   ],
+   "metallic": true,
+   "side": "rotor",
+   "layer": "cap_B",
+   "volume_mm3": 19148.0,
+   "z_range": [
+    90.868,
+    103.282
+   ],
+   "r_max": 46.032
+  },
+  {
+   "name": "optical_rotor_transceiver",
+   "stl": "stl/optical_rotor_transceiver.stl",
+   "color": [
+    0.6,
+    0.1,
+    0.14
+   ],
+   "metallic": false,
+   "side": "rotor",
+   "layer": "cap_B",
+   "volume_mm3": 723.8,
+   "z_range": [
+    99.642,
+    101.258
+   ],
+   "r_max": 12.008
+  },
+  {
+   "name": "optical_stator_transceiver",
+   "stl": "stl/optical_stator_transceiver.stl",
+   "color": [
+    0.6,
+    0.1,
+    0.14
+   ],
+   "metallic": false,
+   "side": "stator",
+   "layer": "cap_B",
+   "volume_mm3": 1407.4,
+   "z_range": [
+    88.644,
+    95.656
+   ],
+   "r_max": 8.006
+  }
+ ]
+}

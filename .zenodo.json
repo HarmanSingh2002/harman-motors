@@ -1,0 +1,31 @@
+{
+  "title": "Harman axial-flux and reluctance motor portfolio: A2-S, S1-S3, R4, 3R, 3E (open hardware v1.0.0)",
+  "upload_type": "other",
+  "version": "1.0.0",
+  "description": "Open hardware release of the A2-S single-stage axial-flux permanent-magnet motor (HVAC / industrial, 400 V and 230 V variants), the S1, S2 and S3 stacked series (two, three and four stator discs with face-magnet rotor discs, one common stamping set), the R4 magnet-free reluctance motors (12/8 SRM and 4-barrier SynRM v2) and the archived 3R / 3E reluctance prototypes: CAD (STEP/STL), DXF lamination profiles, BOMs, winding guide, FEMM simulation scripts and results, renders, explainer videos and a technical specification. All performance values are simulated; no prototype has been built. Hardware under CERN-OHL-W v2, scripts under MIT, documents and media under CC-BY 4.0 (see LICENSES.md). Source location: https://github.com/HarmanSingh2002/harman-motors",
+  "creators": [
+    {
+      "name": "Singh, Harman"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/HarmanSingh2002/harman-motors",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ],
+  "license": "CERN-OHL-W-2.0",
+  "access_right": "open",
+  "keywords": [
+    "axial flux",
+    "electric motor",
+    "open hardware",
+    "yokeless stator",
+    "stacked axial flux",
+    "switched reluctance",
+    "synchronous reluctance",
+    "HVAC",
+    "CERN-OHL-W"
+  ]
+}

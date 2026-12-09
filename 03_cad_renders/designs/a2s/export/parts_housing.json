@@ -1,0 +1,325 @@
+{
+ "script": "housing",
+ "layers": [
+  "mount",
+  "cap_A",
+  "end_A",
+  "stator_1",
+  "rotor_2",
+  "stator_3",
+  "end_B",
+  "cap_B",
+  "shell"
+ ],
+ "explode_center": "rotor_2",
+ "shell_explode": true,
+ "section_angle_deg": 7.5,
+ "parts": [
+  {
+   "name": "drum_shell",
+   "stl": "stl/drum_shell.stl",
+   "color": [
+    0.62,
+    0.66,
+    0.72
+   ],
+   "metallic": true,
+   "side": "rotor",
+   "layer": "shell",
+   "volume_mm3": 122518.3,
+   "z_range": [
+    -0.073,
+    62.873
+   ],
+   "r_max": 105.073
+  },
+  {
+   "name": "end_cap_A",
+   "stl": "stl/end_cap_A.stl",
+   "color": [
+    0.62,
+    0.66,
+    0.72
+   ],
+   "metallic": true,
+   "side": "rotor",
+   "layer": "cap_A",
+   "volume_mm3": 198061.3,
+   "z_range": [
+    -7.621,
+    7.471
+   ],
+   "r_max": 105.073
+  },
+  {
+   "name": "end_cap_B",
+   "stl": "stl/end_cap_B.stl",
+   "color": [
+    0.62,
+    0.66,
+    0.72
+   ],
+   "metallic": true,
+   "side": "rotor",
+   "layer": "cap_B",
+   "volume_mm3": 198061.3,
+   "z_range": [
+    55.329,
+    70.421
+   ],
+   "r_max": 105.073
+  },
+  {
+   "name": "output_flange",
+   "stl": "stl/output_flange.stl",
+   "color": [
+    0.62,
+    0.66,
+    0.72
+   ],
+   "metallic": true,
+   "side": "rotor",
+   "layer": "cap_B",
+   "volume_mm3": 18388.1,
+   "z_range": [
+    66.368,
+    71.432
+   ],
+   "r_max": 46.032
+  },
+  {
+   "name": "bearing_A_races",
+   "stl": "stl/bearing_A_races.stl",
+   "color": [
+    0.55,
+    0.57,
+    0.6
+   ],
+   "metallic": true,
+   "side": "rotor",
+   "layer": "cap_A",
+   "volume_mm3": 10414.4,
+   "z_range": [
+    -6.119,
+    6.919
+   ],
+   "r_max": 27.519
+  },
+  {
+   "name": "bearing_A_balls",
+   "stl": "stl/bearing_A_balls.stl",
+   "color": [
+    0.95,
+    0.95,
+    0.92
+   ],
+   "metallic": false,
+   "side": "rotor",
+   "layer": "cap_A",
+   "volume_mm3": 1030.7,
+   "z_range": [
+    0.392,
+    3.958
+   ],
+   "r_max": 24.808
+  },
+  {
+   "name": "bearing_B_races",
+   "stl": "stl/bearing_B_races.stl",
+   "color": [
+    0.55,
+    0.57,
+    0.6
+   ],
+   "metallic": true,
+   "side": "rotor",
+   "layer": "cap_B",
+   "volume_mm3": 10414.4,
+   "z_range": [
+    55.881,
+    68.919
+   ],
+   "r_max": 27.519
+  },
+  {
+   "name": "bearing_B_balls",
+   "stl": "stl/bearing_B_balls.stl",
+   "color": [
+    0.95,
+    0.95,
+    0.92
+   ],
+   "metallic": false,
+   "side": "rotor",
+   "layer": "cap_B",
+   "volume_mm3": 1030.7,
+   "z_range": [
+    62.392,
+    65.958
+   ],
+   "r_max": 24.808
+  },
+  {
+   "name": "mount_flange",
+   "stl": "stl/mount_flange.stl",
+   "color": [
+    0.45,
+    0.5,
+    0.58
+   ],
+   "metallic": true,
+   "side": "stator",
+   "layer": "mount",
+   "volume_mm3": 116672.5,
+   "z_range": [
+    -28.617,
+    -10.536
+   ],
+   "r_max": 91.064
+  },
+  {
+   "name": "axle_spacer_mount",
+   "stl": "stl/axle_spacer_mount.stl",
+   "color": [
+    0.75,
+    0.77,
+    0.8
+   ],
+   "metallic": true,
+   "side": "stator",
+   "layer": "mount",
+   "volume_mm3": 1148.6,
+   "z_range": [
+    -10.612,
+    -6.088
+   ],
+   "r_max": 17.512
+  },
+  {
+   "name": "axle_heatsink_base",
+   "stl": "stl/axle_heatsink_base.stl",
+   "color": [
+    0.45,
+    0.5,
+    0.58
+   ],
+   "metallic": true,
+   "side": "stator",
+   "layer": "mount",
+   "volume_mm3": 25107.6,
+   "z_range": [
+    -66.615,
+    -29.585
+   ],
+   "r_max": 21.015
+  },
+  {
+   "name": "axle_heatsink_fins",
+   "stl": "stl/axle_heatsink_fins.stl",
+   "color": [
+    0.45,
+    0.5,
+    0.58
+   ],
+   "metallic": true,
+   "side": "stator",
+   "layer": "mount",
+   "volume_mm3": 159844.2,
+   "z_range": [
+    -65.659,
+    -36.041
+   ],
+   "r_max": 85.059
+  },
+  {
+   "name": "axle_heat_pipe",
+   "stl": "stl/axle_heat_pipe.stl",
+   "color": [
+    0.78,
+    0.45,
+    0.25
+   ],
+   "metallic": false,
+   "side": "stator",
+   "layer": "mount",
+   "volume_mm3": 4921.3,
+   "z_range": [
+    -65.605,
+    54.905
+   ],
+   "r_max": 7.005
+  },
+  {
+   "name": "axle_locknut",
+   "stl": "stl/axle_locknut.stl",
+   "color": [
+    0.75,
+    0.77,
+    0.8
+   ],
+   "metallic": true,
+   "side": "stator",
+   "layer": "cap_B",
+   "volume_mm3": 3298.7,
+   "z_range": [
+    68.886,
+    74.914
+   ],
+   "r_max": 20.014
+  },
+  {
+   "name": "encoder_cap",
+   "stl": "stl/encoder_cap.stl",
+   "color": [
+    0.62,
+    0.66,
+    0.72
+   ],
+   "metallic": true,
+   "side": "rotor",
+   "layer": "cap_B",
+   "volume_mm3": 10368.5,
+   "z_range": [
+    71.378,
+    83.522
+   ],
+   "r_max": 32.022
+  },
+  {
+   "name": "encoder_magnet",
+   "stl": "stl/encoder_magnet.stl",
+   "color": [
+    0.8,
+    0.15,
+    0.15
+   ],
+   "metallic": false,
+   "side": "rotor",
+   "layer": "cap_B",
+   "volume_mm3": 80.4,
+   "z_range": [
+    79.897,
+    81.503
+   ],
+   "r_max": 4.003
+  },
+  {
+   "name": "encoder_sensor",
+   "stl": "stl/encoder_sensor.stl",
+   "color": [
+    0.1,
+    0.4,
+    0.22
+   ],
+   "metallic": false,
+   "side": "stator",
+   "layer": "cap_B",
+   "volume_mm3": 1407.4,
+   "z_range": [
+    68.894,
+    75.906
+   ],
+   "r_max": 8.006
+  }
+ ]
+}
