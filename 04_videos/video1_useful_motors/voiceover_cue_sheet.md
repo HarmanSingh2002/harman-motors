@@ -2,7 +2,7 @@
 
 Picture: `../video1_apple_timing_preview.mp4`, 1920×1080, 60 fps, 09:39.163 long (579.163 s), with the Apple scratch voice (Daniel, 170 wpm) muxed in for timing. The captions are burned in and follow this script. Exact per-cue Apple durations and a teleprompter view are in `../voiceover_timing_sheet.md`.
 
-All performance values are simulated; no prototype has been built. The end card carries the placeholders `[GITHUB_URL]` and `[ZENODO_DOI]`; set them in `make_videos.py` after publishing v1.0.0 and re-render.
+All performance values are simulated; no prototype has been built. The end card shows github.com/HarmanSingh2002/harman-motors and doi.org/10.5281/zenodo.25025705.
 
 Each scene runs from **Start** to **End**. The scratch voice fills **Start → Speech end**, then the picture holds. Your take for a scene must fit before its **End**.
 

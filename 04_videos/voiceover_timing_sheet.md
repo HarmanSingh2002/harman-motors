@@ -4,7 +4,7 @@ Scratch voice: macOS `say -v Daniel -r 170` (no Premium/Enhanced voice or Alex i
 
 **Start / End** are the scene boundaries in `video1_apple_timing_preview.mp4`. Each scene's speech starts at **Start**; the Apple voice needs **Apple duration**, then the picture holds for the pause (0.55 s; the end card 4.0 s). Your take should fit within **Start → End**; a slower take means the picture has to be re-timed to your recording.
 
-All performance values are simulated; no prototype has been built. The end card shows `[GITHUB_URL]` and `[ZENODO_DOI]` until v1.0.0 is published (set `GITHUB_URL` / `ZENODO_DOI` in `make_videos.py`).
+All performance values are simulated; no prototype has been built. The end card shows github.com/HarmanSingh2002/harman-motors and doi.org/10.5281/zenodo.25025705 (`GITHUB_URL` / `ZENODO_DOI` in `make_videos.py`).
 
 Every number in the narration is read from `01_specs/designs.py` (via `params.py`), the result JSONs in `02_femm/` and the CAD export in `03_cad_renders/designs/<tag>/export/`. Check against the briefed values: all match.
 

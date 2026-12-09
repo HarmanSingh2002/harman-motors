@@ -11,7 +11,7 @@ v1.0.0 timing preview for video 1 (A2-S · S-series · R4), with an Apple TTS sc
   04_videos/preview_build/                        comparison chart and audio intermediates
 
 The narration and visuals come from make_videos.video1() (Pass 16 numbers, Pass 16 Blender clips
-clips/*_p16, end card with [GITHUB_URL] / [ZENODO_DOI] placeholders). Durations are measured with ffprobe.
+clips/*_p16, end card with the GitHub link and Zenodo DOI). Durations are measured with ffprobe.
 
 Run:  python 04_videos/make_v1_preview.py [--audio-only]
 """
@@ -88,8 +88,8 @@ def timing_sheet(segs, full, total, mismatches):
          "**Start**; the Apple voice needs **Apple duration**, then the picture holds for the pause "
          f"({V.PAUSE:.2f} s; the end card {segs[-1].hold_s:.1f} s). Your take should fit within **Start → End**; a "
          "slower take means the picture has to be re-timed to your recording.", "",
-         "All performance values are simulated; no prototype has been built. The end card shows `[GITHUB_URL]` and "
-         "`[ZENODO_DOI]` until v1.0.0 is published (set `GITHUB_URL` / `ZENODO_DOI` in `make_videos.py`).", "",
+         f"All performance values are simulated; no prototype has been built. The end card shows {M.GITHUB_URL} and "
+         f"{M.ZENODO_DOI} (`GITHUB_URL` / `ZENODO_DOI` in `make_videos.py`).", "",
          "Every number in the narration is read from `01_specs/designs.py` (via `params.py`), the result JSONs in "
          "`02_femm/` and the CAD export in `03_cad_renders/designs/<tag>/export/`. Check against the briefed values: "
          + ("all match." if not mismatches else "differences (file values used): " + "; ".join(mismatches) + "."), "",
@@ -110,8 +110,8 @@ def cue_sheet(segs, total):
          f"Picture: `../video1_apple_timing_preview.mp4`, 1920×1080, 60 fps, {ts(total)} long ({total:.3f} s), with the "
          f"Apple scratch voice ({VOICE}, {RATE} wpm) muxed in for timing. The captions are burned in and follow this "
          f"script. Exact per-cue Apple durations and a teleprompter view are in `../voiceover_timing_sheet.md`.", "",
-         "All performance values are simulated; no prototype has been built. The end card carries the placeholders "
-         "`[GITHUB_URL]` and `[ZENODO_DOI]`; set them in `make_videos.py` after publishing v1.0.0 and re-render.", "",
+         f"All performance values are simulated; no prototype has been built. The end card shows {M.GITHUB_URL} and "
+         f"{M.ZENODO_DOI}.", "",
          "Each scene runs from **Start** to **End**. The scratch voice fills **Start → Speech end**, then the picture "
          "holds. Your take for a scene must fit before its **End**.", "",
          "| # | Chapter | Scene | Start | End | Length | Speech end (Apple) |", "|---|---|---|---|---|---|---|"]

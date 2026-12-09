@@ -166,7 +166,7 @@ def clip_or_still(name, still_path):
 
 
 # ====================================================================== video 1
-# v1.0.0 script (Pass 16 geometry). Placeholders for the end card: set these after publishing v1.0.0.
+# v1.0.0 script (Pass 16 geometry). End-card links (published 2026-12-09).
 GITHUB_URL = "github.com/HarmanSingh2002/harman-motors"
 ZENODO_DOI = "doi.org/10.5281/zenodo.25025705"
 HERO = os.path.join(ROOT, "release_v1.0.0", "hero_renders")
@@ -409,7 +409,7 @@ def video1(D, out_dir):
     seg.append(V.Segment("Comparison", "In numbers", "The same comparison as charts: torque per kilogram, "
                          "efficiency, and torque ripple, one measure per panel.",
                          V.still(cpath, box=(30, 120, V.W - 30, V.H - 150), zoom=0.02)))
-    # ---- end card (placeholders until v1.0.0 is published)
+    # ---- end card (GitHub link + Zenodo DOI)
     end = V.Segment(
         "Release v1.0.0", "Files and links",
         "Everything in this video is open hardware: CAD, lamination drawings, bills of materials, the winding guide, "
