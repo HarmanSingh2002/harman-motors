@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use these designs, please cite them as below."
+title: "Harman motor portfolio: A2-S, S1-S3, R4 (open hardware)"
+authors:
+  - family-names: Singh
+    given-names: Harman
+doi: 10.5281/zenodo.25025705
+repository-code: "https://github.com/HarmanSingh2002/harman-motors"
+license: CERN-OHL-W-2.0
+version: 1.0.0
+date-released: 2026-12-09

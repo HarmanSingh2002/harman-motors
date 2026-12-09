@@ -1,5 +1,7 @@
 # Harman motor portfolio: open hardware release v1.0.0
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25025705.svg)](https://doi.org/10.5281/zenodo.25025705)
+
 Hardware design files (CAD, DXF, BOM, drawings) are licensed under **CERN-OHL-W v2** (`LICENSE`), scripts under **MIT** (`LICENSE-CODE`), and documents, renders, videos, result data and the technical specification under **CC-BY 4.0** (`LICENSE-DOCS`). `LICENSES.md` maps every folder and file type to its licence.
 
 **Source location** (CERN-OHL-W v2): https://github.com/HarmanSingh2002/harman-motors. If you make products from these files, keep this Source Location visible on the product or its documentation where practicable.
@@ -50,3 +52,7 @@ Paths are relative to the repository root.
 - Simulation-only, no prototype yet. Treat every number as a design target until measured.
 - **3R / 3E** are archived R&D prototypes (`docs/rnd_archive.md`).
 - Anyone making or selling these motors is responsible for their own freedom-to-operate check.
+
+## How to cite
+
+Harman Singh (2026). *Harman motor portfolio: A2-S, S1–S3, R4 (open hardware)*. Zenodo. https://doi.org/10.5281/zenodo.25025705

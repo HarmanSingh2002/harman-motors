@@ -168,7 +168,7 @@ def clip_or_still(name, still_path):
 # ====================================================================== video 1
 # v1.0.0 script (Pass 16 geometry). Placeholders for the end card: set these after publishing v1.0.0.
 GITHUB_URL = "github.com/HarmanSingh2002/harman-motors"
-ZENODO_DOI = "[ZENODO_DOI]"
+ZENODO_DOI = "doi.org/10.5281/zenodo.25025705"
 HERO = os.path.join(ROOT, "release_v1.0.0", "hero_renders")
 P16 = "_p16"                                   # Blender clips rendered from the Pass 16 CAD (clips/<name>_p16)
 

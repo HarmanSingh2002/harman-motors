@@ -20,5 +20,5 @@
 - [ ] **Review:** read `README.md`, `LICENSES.md` and the technical specification end to end, and spot-check `public_repo/`
 - [ ] **Optional video re-render:** watch both final MP4s; re-render if any on-screen text or narration needs updating for this release
 - [ ] **Upload** `public_repo/` (repository) and the archive (Zenodo)
-- [ ] **Mint DOI** on Zenodo; record it here and in `README.md`
+- [x] **DOI minted** on Zenodo: 10.5281/zenodo.25025705 (all versions), in `README.md` and `CITATION.cff`
 - [ ] **Tag** the repository `v1.0.0`

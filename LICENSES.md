@@ -14,6 +14,7 @@ Rules of precedence: the file-type rule for `*.py` / `*.sh` (MIT) wins over the 
 SPDX identifiers: `CERN-OHL-W-2.0`, `MIT`, `CC-BY-4.0`.
 
 Source location (CERN-OHL-W v2, section 4.1): https://github.com/HarmanSingh2002/harman-motors
+Archived release (all versions): https://doi.org/10.5281/zenodo.25025705
 Each motor folder in `release_v1.0.0/manufacturing/` carries its own `NOTICE.md` with this licence notice.
 
 All performance values in this repository are simulated. No prototype has been built or measured.
