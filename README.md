@@ -34,6 +34,7 @@ Paths are relative to the repository root.
 | `release_v1.0.0/A2S_S_Series_Technical_Specification.pdf` | technical specification of the A2-S / S-series architecture, with drawings |
 | `01_specs/` | design parameters (`params*.py`, `designs.py`; select a design with `MOTOR_DESIGN=<tag>`) |
 | `02_femm/` | FEMM simulation scripts, results (JSON) and plots |
+| `02_femm/axial_<a2s,s1,s2,s3>_<inner,mid,outer>.fem`, `_r4_srm.fem`, `_r4_synrm_v2.fem` | FEMM 4.2/5 models of the five released motors at rated load (axial motors: one file per radial slice, unrolled). Open in FEMM and press Solve to see the field; plots: `bfield_<tag>.png`, `torque_<tag>.png` |
 | `03_cad_renders/` | CadQuery scripts, STEP / STL exports and renders (`designs/<tag>/`, `sketch_r4/`, `sketch3r/`, `sketch3e/`) |
 | `04_videos/` | explainer-video build scripts, narration scripts, cue and timing sheets, captions and chapters (the videos themselves are published separately) |
 | `docs/rnd_archive.md` | archived R&D notes (3R, 3E) |
